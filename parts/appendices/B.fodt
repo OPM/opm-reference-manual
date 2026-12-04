@@ -13137,10 +13137,112 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:list-item>
         <text:list>
          <text:list-item>
-          <text:p text:style-name="_40_TextBody">HIGHLIGHT1.</text:p>
+          <text:p text:style-name="_40_TextBody">User specific command line options to be used for all runs can now be added to a configuration file in the user's home directory.</text:p>
          </text:list-item>
          <text:list-item>
-          <text:p text:style-name="_40_TextBody">HIGHLIGHT2.</text:p>
+          <text:p text:style-name="_40_TextBody">Added support for solving for the reservoir and wells as a single coupled linear system. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added a parallel implementation of the mixed-precision linear solver leveraging OPM's ISTL framework.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added the option to output detailed timings to the performance summary at the end of the simulation.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for irreversible threshold pressures between equilibration regions.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">OPM Flow's geomechanics model can now be run with the THERMAL option to model thermoelastic effects. The coupling parameter (BIOT temperature coefficient) is calculated from either the thermal expansion ratio or thermal expansion coefficient entered using the THERMEXR or THELCOEF keyword. The TEMP option is not currently supported.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The LICENSES keyword is now parsed and ignored with a warning message rather than stopping the run with an error message.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for multi-component salts when using the CO2STORE model.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for the ADDZCORN keyword.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Each nonlinear domain decomposition (NLDD) subdomain is now extended so that it overlaps with layers of the neighbouring cells.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for modifying the DEPTH array in the EDIT section. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parsing support has been added for surface equation of state (EOS) keywords: ACFS, BICS, EOSS, MWS, PCRITS, SSHIFTS, TCRITS, VCRITS, and ZCRITS. In addition, support has been added for the reservoir EOS keyword ZCRIT.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Vertical end-point scaling of relative permeability and capillary pressure curves has been implemented for two-phase gas-water cases.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Partial support has been added for the ROCKTABH keyword. Support has been added for ROCKCOMP(ROCKOPT) equal to HYSTER.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for outputting solvent mass fractions to the Restart file when the PVTSOL option has been activated.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support for modifying integer arrays using the ADDREG, EQUALREG, and MULTIREG keywords has been implemented.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support for modifying integer arrays using the OPERATER keyword has been implemented.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support for modifying integer arrays using the OPERATE keyword has been implemented.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for the AQANTRC keyword that defines the initial tracer concentration for analytical aquifers.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The SWATINIT keyword can now be used to equilibrate two-phase gas-water cases.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for field and group level water-gas ratio [FG]WGR summary output.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for production network node outlet branch summary vectors for: oil, water, gas, and liquid rates, and pressure drop.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for the connection water-gas ratio (CWGR) summary vector.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added partial support for Summary output to the experimental compositional simulator.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for well event indicator WPWE[0-7] summary vectors.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for the GNETINJE keyword that defines the configuration of group injection networks. This is similar to the GRUPNET keyword for production networks.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for GECON keyword item 7 (ACTION) equal to WELL.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for RPTRST keyword mnemonic NORST to request graphics only or minimal restart files.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Partial support for the CECON keyword has been implemented including the CON, +CON, and WELL workover procedures.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for WECON keyword item 7 (ACTION) equal to +CON.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for WECON keyword items 14 (minimum liquid rate) and 16 (minimum reservoir fluid rate).</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Partial support has been added for the WELDRAW keyword. Currently, only item 4 WELDRAW(USE_LIMIT) equals NO and item 5 WELDRAW(GRID_BLOCKS) equals AVG are supported.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for group and field level tracers quantities in Restart files.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Extended network model topology is now validated when the deck is parsed.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for the Conjugate Gradient (CG) solver in OPM Flow's flexible linear solver system.</text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The weighting of well edges used by the Metis and Zoltan partitioners has been reduced, and all cells perforated by one well are considered to be pairwise neighboring. In several, cases this gives a speed-up of up to 50%.</text:p>
          </text:list-item>
         </text:list>
        </text:list-item>
@@ -13502,7 +13604,142 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:list-item>
         <text:list>
          <text:list-item text:start-value="1">
-          <text:p text:style-name="_40_TextBody">NEW_FEATURE</text:p>
+          <text:p text:style-name="_40_TextBody">User specific command line options to be used for all runs can now be added to a configuration file in the user's home directory, $(HOME)/.config/OpmFlow/user_parameters.param (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7172" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7172</text:a>). The file format is the same as for a standard parameter file. Parameters specified on the command line or via the --parameter-file will take precedence. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for solving for the reservoir and wells as a single coupled linear system, rather than handling the wells separately through Schur complement elimination (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7111" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7111</text:a>). This option can be selected by specifying the command line option --linear-solver=system_cpr." </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added a parallel implementation of the mixed-precision linear solver leveraging OPM's ISTL framework (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7048" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7048</text:a>). See <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/tree/master/opm/simulators/linalg/mixed" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">opm/simulators/linalg/mixed/README.md</text:a> for more information. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The command line option --threads-per-process, which specifies how many threads will be used per process, now takes precedence over the environment variable OPM_NUM_THREADS (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7487" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7487</text:a>). If the command line option is not set then it will default to two when OpenMP is available, otherwise it will default to one. If it is set to '-1' then the number of threads will be determined by OpenMP. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for irreversible threshold pressures between equilibration regions (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7085" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7085</text:a>). See the IRREVER option on the EQLOPTS keyword. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Flow only supports the fully implicit solution method for compositional runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7401" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7401</text:a>). If the FULLIMP keyword is not specified, or either the AIM or IMPES keywords are specified in the RUNSPEC section then a warning message will be output and the simulation will continue. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for the AIM keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5361" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5361</text:a>). In the commercial compositional simulator this keyword selects the AIM (Adaptive IMplicit) solution option. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">OPM Flow's geomechanics model can now be run with the THERMAL option to model thermoelastic effects (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7396" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7396</text:a>). The coupling parameter (BIOT temperature coefficient) is calculated from either the thermal expansion ratio or thermal expansion coefficient entered using the THERMEXR or THELCOEF keyword. The TEMP option is not currently supported. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The LICENSES keyword is now parsed and ignored with a warning message rather than stopping the run with an error message (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7404" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7404</text:a>). OPM Flow has no license management, so this keyword is irrelevant. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for multi-component salts when using the CO2STORE model (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5159" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5159</text:a>). The multi-component salts are activated using the SALTMC keyword in the RUNSPEC section, and the initial salt molalities are specified using the SALINITC keyword in the PROPS section. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for the ADDZCORN keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7059" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7059</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for the SSHIFT keyword to specify volume shift parameters in compositional runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5170" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5170</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for the COMPVD keyword to specify the initial total composition variation with depth in compositional runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5167" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5167</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for the PRCORR keyword to select the modified Peng-Robinson equation of state in compositional runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5166" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5166</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parsing support has been added for surface equation of state (EOS) keywords: ACFS, BICS, EOSS, MWS, PCRITS, SSHIFTS, TCRITS, VCRITS, and ZCRITS (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5199" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5199</text:a>). In addition, support has been added for the reservoir EOS keyword ZCRIT. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parsing support has been added for the OMEGAA, OMEGAB, OMEGAAS, and OMEGABS keywords that override the default values of the equation of state omega coefficients supplied by the simulator (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5206" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5206</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parsing support has been added for the TBOIL and TBOILS keywords that define the component boiling point temperatures (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5207" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5207</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for the LBCCOEF keyword that overrides the Lorentz–Bray–Clark (LBC) viscosity correlation coefficients used in compositional runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5220" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5220</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parsing support has been added for the FACTLI and PARACHOR keywords (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5355" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5355</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Partial support has been added for the ROCKTABH keyword, which defines the rock compaction hysteresis parameters when the HYSTER option has been selected on the ROCKCOMP keyword in the RUNSPEC section (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7432" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7432</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5383" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5383</text:a>). Support has been added for ROCKCOMP(ROCKOPT) equal to HYSTER. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for outputting solvent mass fractions to the Restart file when the PVTSOL option has been activated (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7452" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7452</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5389" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5389</text:a>). The solvent oil and gas phase mass fractions can be requested by setting the SOLVMFO and SOLVMFG mnemonics on the RPTRST keyword. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for compositional equilibration using the EQUIL keyword in the SOLUTION section (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5113" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5113</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parser support has been added for defining gas plant tables using the GPTABLE keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5214" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5214</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for the AQANTRC keyword that defines the initial tracer concentration for analytical aquifers (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7191" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7191</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The experimental compositional simulator (flow_comp) now supports equilibration for models containing an oil-water contact (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7428" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7428</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The SWATINIT keyword can now be used to equilibrate two-phase gas-water cases (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7476" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7476</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5410" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5410</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for production network node outlet branch summary vectors for: oil, water, gas, and liquid rates, and pressure drop (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7127" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7127</text:a>). The summary vectors G[OWGL]PRNB and GPRB respectively report the values at the end of network balancing, as specified by the NETBALAN keyword. Similarly, the summary vectors G[OWGL]PRNB2 and GPRB2 report the actual values at the end of the converged time step. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for the connection water-gas ratio (CWGR) summary vector (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5307" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5307</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for well event indicator WPWE[0-7] summary vectors (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7395" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7395</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5352" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5352</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parsing support has been added for additional compositional summary vectors: F[OG]DN, F[XYZ]MF, FCHM[RT], FCMI[RT], and GCHM[RT] (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5391" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5391</text:a>). In addition, parsing of the compositional well W[AXYZ]MF, WC[GO]MR summary vectors has been fixed. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Three new arrays intended to expose ICD-specific properties that have been added to the segment-level RFT (SEG) output: SEGLEN is the ICD's length along the segment, SEGQICD is the ICD's maximum absolute flow rate, and SEGFSCAL is the ICD's effective scaling factor (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5119" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5119</text:a>). Regular segments and valves (defined by the WSEGVALV keyword) get zero-valued entries. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for the GNETINJE keyword that defines the configuration of group injection networks (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5184" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5184</text:a>). This is similar to the GRUPNET keyword for production networks. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for RPTRST keyword mnemonic NORST to request graphics only or minimal restart files (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5122" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5122</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Partial support for the CECON keyword has been implemented including the CON, +CON, and WELL workover procedures (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5196" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5196</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7174" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7174</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for WECON keyword item 7 (ACTION) equal to +CON (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7141" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7141</text:a>). This option closes the worst offending connection (or completion if defined) and all those below it. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for thermal multi-segment wells by adding support for thermal property items on the WELSEGS and COMPSEGS keywords and adding support for the WSEGHEAT keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5233" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5233</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parser support has been added for the LGRON and LGROFF keywords (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5263" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5263</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Partial support has been added for the WELDRAW keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7346" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7346</text:a>). Currently, only item 4 WELDRAW(USE_LIMIT) equals NO and item 5 WELDRAW(GRID_BLOCKS) equals AVG are supported. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The geomechanical items have been moved from the BCPROP keyword to the new BCMECH keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5295" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5295</text:a>). This allows both keywords to be used together in a deck, or for one to be defined without the other. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added the spring (or zero Robin-type) boundary condition option when using the TPSA geomechanics model, this essentially defines a spring with a given shear modulus anchored at a given distance outside the boundary (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7392" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7392</text:a>). This is selected by specifying the SPRING type on the BCMECH keyword. The SPRING boundary condition lies between the NONE (spring at zero distance) and the FREE (spring at infinite distance) boundary conditions. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for the CVCRIT keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5392" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5392</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Parser support has been added for the WCONINJE keyword injector types HCGAS and HCOIL for compositional runs, along with the WINJGAS and WINJOIL keywords that specify the injected gas and oil (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5390" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5390</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added parser support for the GINJGAS keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5395" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5395</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for the Conjugate Gradient (CG) solver in OPM Flow's flexible linear solver system (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7228" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7228</text:a>). The CG solver is the right Krylov method for symmetric positive-definite (SPD) systems that arise in elasticity/mechanics solves, where the Biconjugate Gradient Stabilized (BiCGSTAB) solver wastes roughly half its work. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">A CPRW pressure stage has been added to the system solver, which is selected using the command line option --linear-solver=system_cprw (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7278" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7278</text:a>). The pressure stage of --linear-solver=system_cpr was reservoir-only, so the well unknowns never reached the coarse system. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The build system now supports automatically locating the zoltan.h file in case the path is set incorrectly (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5201" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5201</text:a>). </text:p>
          </text:list-item>
         </text:list>
        </text:list-item>
@@ -13529,7 +13766,151 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:list-item>
         <text:list>
          <text:list-item text:start-value="1">
-          <text:p text:style-name="_40_TextBody">IMPROVEMENT. </text:p>
+          <text:p text:style-name="_40_TextBody">Added a command line option to end the simulation at a specified report step (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/5911" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5911</text:a>). Use the command line option --end-step=n, where n is the report step. If n is negative the simulation will run to the end of the schedule. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The default number of Newton iterations has been reduced to one to speed up the linear elasticity solves when using the TPSA model (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7359" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7359</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added the option to output detailed timings to the performance summary at the end of the simulation (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7352" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7352</text:a>). This option is selected using the --output-extra-convergence-info command line option by adding "performance" to the comma delimited string. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The command line option --input-skip-mode, which specifies how SKIP100/ENDSKIP and SKIP300/ENDSKIP blocks should be treated, is now supported by the wellgraph, plot_ms_wells, and networkgraph utilities (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5405" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5405</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now ensures that conformal grids stay topologically connected when cells are removed by MINPV (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-grid/pull/1064" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#1064</text:a>). Conformal grids are an experimental feature aimed as supporting geomechanical workflows, that should not generally be used for traditional reservoir simulations. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">In geomechanics runs grid partition overlaps are now kept where there is zero transmissibility, as is done for thermal runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7329" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7329</text:a>). Also, when the experimental Fracture model is active the schedule keywords are retained since the seed values are required during the run, not only at setup. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">In cases where the LGR region contains inactive host cells, the properties of the LGR cells are now taken from the correct host cells (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5409" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5409</text:a>). Previously, the host cells were incorrectly indexed if the LGR region contained any inactive host cells. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">LGR cells are now also deactivated if their host cells have been deactivated due to a minimum pore volume specified using either the MINPV or MINPVV keywords (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5408" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5408</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Each nonlinear domain decomposition (NLDD) subdomain is now extended so that it overlaps with layers of the neighbouring cells (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7521" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7521</text:a>). The number of layers can be specified using the --nldd-num-overlap-layers command line option, which now defaults to one. Setting this to zero will give the previous behaviour. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for modifying the DEPTH array in the EDIT section (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7327" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7327</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The PLYSHLOG keyword now supports multiple PVT regions (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5139" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5139</text:a>). Previously, this keyword could only be used with one PVT region. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">If the PVTW and DENSITY keywords are not provided for a compositional run with the water phase present then the water properties will now be defaulted (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5299" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5299</text:a>). Previously, an error was reported due to the missing keywords. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Vertical end-point scaling of relative permeability and capillary pressure curves has been implemented for two-phase gas-water cases (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5372" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5372</text:a>). The gas-water capillary pressure is taken from the SWFN keyword. A warning will be output if non-zero capillary pressure is entered on the SGFN keyword. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The experimental compositional simulator (flow_comp) now uses the <text:span text:style-name="Expression">Ω</text:span><text:span text:style-name="ExpressionSub">a</text:span> and <text:span text:style-name="Expression">Ω</text:span><text:span text:style-name="ExpressionSub">b</text:span> values specified using the OMEGAA and OMEGAB keywords in the cubic equation of state (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5420" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5420</text:a>). Previously, these values were ignored and the default values were used. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">If both the VCRIT and ZCRIT keywords are present then the ZCRIT values now take precedence (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5429" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5429</text:a>). Internally the critical volumes are calculated from the input ZCRIT values. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support for modifying integer arrays using the OPERATE keyword has been implemented (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5217" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5217</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Partial support has been added for equilibrating compositional runs using the EQUIL and ZMFVD keywords (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7306" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7306</text:a>). The reservoir temperature can be defined with either the RTEMPVD or RTEMP keyword. Support has been added for EQUIL keyword item 10 equals 1 or 3, and item 11 equals 0 or 1. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">In compositional runs with EQUIL keyword item 10 equals 1 the COMPVD keyword can be used to define a fluid composition and phase versus depth table (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7490" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7490</text:a>). Previously, the run was stopped if the last vapour row and the first liquid row did not straddle the specified gas-oil contact. In this case, a warning is now issued and the gas-oil contact is moved to the nearest of the last vapour row and the first liquid row, and a cell on the last vapour row stays in the gas zone. If EQUIL keyword item 10 equals 3 then an error is output as before, since the contact is used as the reference depth in this case. If the gas zone defined by the COMPVD keyword extents to the water-oil contact, the water will take its pressure from the gas column rather than from the liquid. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for field and group level water-gas ratio [FG]WGR summary output (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5188" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5188</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for registering new summary vectors at the connection level at runtime (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5026" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5026</text:a>). This is in support of fracturing processes which dynamically create well connections as a fracture opens up. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added partial support for Summary output to the experimental compositional simulator (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7388" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7388</text:a>). Some vectors such as surface-conditions in-place volumes are not yet output as these require as flash calculation. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for reporting block summary vectors for the stress tensor BSTRSS(XX, YY, ZZ, XY, XZ, YZ) in mechanics runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7349" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7349</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The output of local grid cell indices (I, J, K) to the SMSPEC file for block (LB*) and well connection (LC*) summary vectors has been fixed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5403" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5403</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Dynamic RFT segment arrays (for example SEGPRES) are now defined for non-flowing wells (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5118" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5118</text:a>). The values are defaulted to zero, except for the oil holdup fraction which is defaulted to one. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">More general user-defined table (UDT) names are now supported (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5135" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5135</text:a>). Previously, only UDT names starting 'TU_' would be recognised. Now, UDT names without an underscore as the third character are also recognised, such as 'TUFBHP'. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for GECON keyword item 7 (ACTION) equal to WELL (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7100" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7100</text:a>). This option shuts or stops the worst offending well as per the AUTO variable on the WELSPECS keyword when the limiting fluid ratio is violated. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added restart output for rotation (ROT) and solid pressure (SPRES) for Geomechanics runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7310" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7310</text:a>). Note that in this implementation the units for Rotation are pressure, and solid pressure is an effective pressure (equal to actual solid pressure minus Biot coefficient multiplied by delta-pressure). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added Restart output for the strain tensor (STRAIN), linear stress tensor (LINSTR), stress tensor without fracture contribution (DELSTR), mechanical potential force (MECHPOTF), and potential pressure force (PRESPOTF) arrays for the TPSA Geomechanics model (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7321" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7321</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Three columns have been added to the INFOITER output file as follows: which condition granted the relaxed CNV tolerance and the tolerance actually applied (CnvRelax, CnvTolUsed), whether a physically converged iteration was blocked by the well-group/network gate (Gate), and what was unsatisfied when the Newton oscillation damping triggered (OscSource) (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7298" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7298</text:a>). The Print file trailer now includes a count of substeps accepted under a relaxed tolerance. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for WECON keyword items 14 (minimum liquid rate) and 16 (minimum reservoir fluid rate) (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7297" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7297</text:a>). Previously, the minimum liquid rate limit failed for cases that didn't include both the oil and water phases. The rates are now summed over the active phases only. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Dynamically created well connections are now passed to the output layer, so the summary engine can instantiate connection-level vectors for them (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7328" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7328</text:a>). This is required by the experimental fracture model that creates connections during the run. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for group and field level tracers quantities in Restart files (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5304" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5304</text:a>). These include injection rates ([FG]TIR*), production rates ([FG]TPR*), injection totals ([FG]TIT*), and production totals ([FG]TPT*). Where applicable, temperatures and energies are output using the tracer name 'HEA', for example field energy injection rate FTIRHEA. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The code now ensures that the dynamic state of the simulator is fully restored following a failed timestep (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7377" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7377</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Extended network model topology is now validated when the deck is parsed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5313" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5313</text:a>). Previously the network structure was only weakly validated, so inconsistent networks were silently accepted and only surfaced later in the simulation. The topology is now checked at the end of each report step that defines or redefines the network to ensure that every source node (a node with no inlets) is a group, and that every flow path ends in a fixed-pressure node (also catching loops). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added support for outputting the traction vectors for each cell face to the Restart file when using OPM Flow's Geomechanics model (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7422" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7422</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5375" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5375</text:a>). The traction vectors can be requested using the TRACT and TRACT- mnemonics on the RPTRST keyword. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">For injectors with registered fracture contributions in the experimental fracture model, each connection's water rate is now split between the matrix and the fractures based on the ratio of the regular connection transmissibility to the fracture contribution, filling the filtrate flow factor, the per-connection fracture water rate, and the well's total fracture-routed rate (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7354" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7354</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now throws errors rather than asserting if the timestep size is not strictly positive or if there is a non-finite change in a solution measure (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7355" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7355</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The per-grid header content that OPM flow writes to the restart file for models with local grid refinements (CARFIN) has been corrected (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5246" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5246</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support has been added for solvent in the group control feasibility check (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7502" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7502</text:a>). The solvent fraction is now treated as gas. Previously, runs with SOLVENT, CO2SOL, or H2SOL activated that had a producer under group control would generate an error. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">If a preferred phase or injection phase is specified that is not active in the run then an input error will now be output (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5565" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5565</text:a>). Previously, this would eventually crash the simulator with an allocator diagnostic ("double free or corruption") instead of a useful input error. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Added the option for specialized implementations of flow to output extra summary information to the end of the Print file (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7253" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7253</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Improved the robustness of runs that rebuild the grid or the linear system mid-run, for example opm-flowgeomechanics does this for a growing fracture grid (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7295" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7295</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Iteration-context resets have been made safe and deterministic for models that re-run a setup phase after structural changes during the nonlinear iteration loop (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7255" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7255</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Specialized implementations of flow can now override the maximum time step size (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7252" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7252</text:a>). This is primarily intended for use with the experimental geomechanics simulator to restrict the fracture growth rate. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">New matrix and vector classes have been introduced for use with the linear elasticity two-point stress approximation (TPSA) geomechanics model (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7357" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7357</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">A new preconditioner structure has been introduced that enables the use of separate preconditioners on the diagonal blocks of the TPSA system matrix (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7358" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7358</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/blob/master/examples/wellgraph.cpp" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">wellgraph</text:a> utility, which reads input decks and generates Graphviz (.gv) files to visualise the relationships between groups and wells, has been extended to also work directly from restart files (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5312" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5312</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The weighting of well edges used by the Metis and Zoltan partitioners has been reduced, and all cells perforated by one well are considered to be pairwise neighboring (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-grid/pull/1035" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#1035</text:a>). Tests showed that the algorithm with the new weights is as good as the previous version, and in several cases gives a significant improvement (up to 50% faster). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The utility program opmhash now adds the first date record to the output for all DATES keywords (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5227" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5227</text:a>). </text:p>
          </text:list-item>
         </text:list>
        </text:list-item>
@@ -13556,7 +13937,178 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:list-item>
         <text:list>
          <text:list-item text:start-value="1">
-          <text:p text:style-name="_40_TextBody">BUG_FIX.</text:p>
+          <text:p text:style-name="_40_TextBody">Fixed a bug where the simulator could get stuck in a loop if an optional section (for example, EDIT) was skipped and the next section header (for example, PROPS) wasn't in the deck (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5262" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5262</text:a>). The simulator now also recognises section headers with trailing decoration after column eight, for example "EDIT    ========". </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Corrected the behaviour of gas-water dissolution with TPSA simulations by activating a valid constant-temperature energy model (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7176" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7176</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The TPSA model is now only activated if it is explicitly selected using the MECHSOLV keyword (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5257" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5257</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The correct water PVT properties are now used for Carter-Tracy aquifers in CO2SOL and H2SOL runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7504" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7504</text:a>). Also, the temperature is now set correctly for CO2SOL and H2SOL restart cases without TEMP in the restart file. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Correct geometric references at LGR boundaries have been restored, and symmetric physically consistent transmissibility calculations are now ensured across coarse-fine grid interfaces (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-grid/pull/1022" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#1022</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Fixed an edge case in the parallel ILU/linear operator setup: when a partition had an empty index set, the interior size calculation could incorrectly return 1 instead of 0 (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7181" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7181</text:a>). This could lead to invalid indexing and a segmentation fault for disconnected reservoir regions. The fix now correctly handles empty index sets and returns zero. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Fixed thermal conductivity between partitions in parallel runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7215" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7215</text:a>). Previously, overlaps between partitions would be filtered out if they had zero transmissibility. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Fixed serialization of Cartesian local grid refinement (Carfin) objects (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5250" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5250</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The PINCH keyword will now not try to create a non-neighbour connection if either of the cells immediately above or below the pinched-out cells is collapsed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-grid/pull/935" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#935</text:a>). A cell is collapsed if it has zero thickness, that is each of the corner-points on its top face coincides with the corresponding corner on its base. Previously, this would have resulted in the model aborting. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The order of the LGR sections has been corrected in the INIT and UNRST files (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5252" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5252</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now guards against an out-of-bounds error in MinpvProcessor::process (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-grid/pull/1051" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#1051</text:a>). Previously, this error could occur when a column of cells at the base of the grid was deactivated due to the minimum pore volume threshold (see the MINPV keyword). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The validation and indexing of nested CARFIN regions has been corrected (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5256" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5256</text:a>). Previously, the CARFIN indices were checked against the global grid dimensions, potentially causing valid nested CARFINs to be rejected when their parent LGR had larger dimensions that the global grid. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The initialization of threshold pressures across faults has been fixed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7381" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7381</text:a>). Previously, an exception could be thrown when the THPRESFT keyword was used in parallel runs. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">LGR cell sizes in the INIT file are now divided by the number of LGR cells per host cell (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5406" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5406</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The blocks of LGR data written to the INIT, restart, and NNC output now follow the same order as in the EGRID file (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5412" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5412</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The pressure dependence of water density when using the WATDENT keyword in THERMAL runs has been fixed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5242" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5242</text:a>). Previously, the water compressibility defined by the PVTW keyword was silently ignored in this case. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now guards against three-point relative-permeability scaling overshooting the specified maximum value when saturation endpoints coincide (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5384" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5384</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The vectors containing the "water vaporization versus pressure and salt concentration" tables entered using the RWGSALT keyword are now resized (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5427" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5427</text:a>). Previously, the vectors were not resized causing an out-of-bounds error whenever the RWGSALT keyword was used. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The pressure has been clamped to a minimum of 1 Pa to prevent infinite values in the solubility calculations (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5468" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5468</text:a>). Also, extrapolation of CO<text:span text:style-name="Sub">2</text:span> density below the table minimum has been modified to avoid negative values at pressures below a few kPa. Previously, following the 2025.04 release, flow struggled to run the SPE11B case with the tuning and grid setup used in the benchmark study. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support for modifying integer arrays using the ADDREG, EQUALREG, and MULTIREG keywords has been implemented (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5210" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5210</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Support for modifying integer arrays using the OPERATER keyword has been implemented (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5215" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5215</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The global EQLNUM, PVTNUM, SWATINIT, and FIP arrays are now mapped to the LGR cells (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7244" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7244</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The summary output of historical rates, ratios, and totals (for example WOPRH, WOPTH) for prediction wells has been corrected (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5141" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5141</text:a>). Previously, target rates had been output for prediction wells. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The summary vectors FRPV and RRPV now output field and region pore volumes at reservoir conditions rather than reference conditions (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7169" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7169</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5218" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5218</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Fixed the summary output of tracer rates (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7187" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7187</text:a>). Previously, well efficiency factors were applied twice to tracer rates in the summary output. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Fixed the summary output of vaporised oil and dissolved gas rates (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7219" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7219</text:a>). Previously, well efficiency factors were applied twice to tracer rates in the summary output. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The calculation of the ROEW summary vector has been updated (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5280" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5280</text:a>). As a result the COPT summary vector is now only output if requested, previously it was output whenever the ROEW summary vector was requested in the SUMMARY section. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Summary vectors for well connections located in local grids now reference the correct LGR and local cell index (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5399" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5399</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Previously, the summary vectors WLPTH, GLPTH and FLPTH had no restart file entry and started from zero after a restart (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5418" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5418</text:a>). They are now derived from the oil and water history totals, as is already done for LPT. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The summary vectors WBHPH and WTHPH are now set to zero for wells in prediction mode (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5387" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5387</text:a>). Previously, these vectors were set to the well pressure targets or constraints. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator will now restart cases that contain wells directly parented to the FIELD group (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5198" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5198</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Unit handling has been added for the water-gas ratio quantity (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5219" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5219</text:a>). In addition, units have defined for the GECON keyword's ratio items ensuring that UDA values are converted correctly (especially in input decks using FIELD units). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Group injection controls are now preserved when the GCONSALE keyword is declared for a group (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5228" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5228</text:a>). Previously, if a group already had a gas phase ('GAS') control defined using the GCONINJE keyword this would be overwritten by defaults. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">A bug that caused the simulator to throw an exception for some group pressure maintenance (GPMAINT keyword) cases has been fixed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7259" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7259</text:a>). The simulator now checks that a group injection rate target (GCONINJE keyword) has been defined before trying to read the value. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now checks that the well control mode has been specified when a well is first opened (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5259" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5259</text:a>). It is not necessary to specify a control mode if a well is not open. Previously, if a well without a specified control mode was later opened the simulation would fail. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now assigns well connections within a local grid refinement to the correct fluid in place region (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5251" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5251</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The specified minimum timestep size is now applied to converged timesteps (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7265" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7265</text:a>). Previously, despite converging the proposed timestep size could keep shrinking resulting in a stalled simulation that never reaches the next report time. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The Restart file quantity and condition types for actions have been generalised to permit a larger set of quantity types including IJK locations, region IDs, and segment numbers (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5232" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5232</text:a>). However, well name matching for segment level quantities and region ID matching for region level quantities are not yet supported. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">An indexing bug that corrupted the maximum water saturation values has been fixed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7296" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7296</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">An error message is now reported if item 4 of the WGRUPCON keyword is set to RAT for a production well (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5290" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5290</text:a>). The RAT option specifies that the well's guide rate applies to the surface rate of the injection phase, which should only be used for injection wells. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">A bug that caused a segmentation fault when a new well was drilled within an ACTIONX block has been fixed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7258" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7258</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now ensures that explicit changes to the well status (STOP/OPEN) specified in the deck take precedence over the previous runtime status (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7331" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7331</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Restarts have been made more robust by obtaining the ACTIONX dimensions from the restart header arrays rather than relying on RUNSPEC (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5308" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5308</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The ECHO and NOECHO are now allowed to appear inside ACTIONX blocks (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5320" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5320</text:a>). Previously, an error message would be output. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The Restart file handling of hydrocarbon solution tracers (gas dissolved in oil, or oil vaporised into gas) has been modified so that they are allocated and populated only if present (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5303" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5303</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">An out‑of‑bounds read in WellConnections::init that occurs when a well connection carries a position outside the level‑zero Cartesian grid has been fixed (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-grid/pull/1053" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#1053</text:a>). The previous code indexed cartesian_to_compressed without checking bounds, causing undefined behaviour during load balancing. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now ensures that a defaulted guide rate in the WGRUPCON keyword falls back to the formula defined using the GUIDERAT keyword, and potential rates are used when the sum of the guide rates is zero (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7380" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7380</text:a>, <text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5329" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5329</text:a>). In addition, proper fall-back ensures the group production target is not exceeded. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The maximum rate at which the solution gas-oil ratio (Rs) and vaporized oil-gas ratio (Rv) can increase can be limited using the DRSDT and DRVDT keywords (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7411" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7411</text:a>). The limiting values of Rs and Rv at the end of the first timestep are now correctly evaluated based on the initial conditions. Previously, the limiting values were evaluated relative to zero for the first timestep, which could incorrectly limit Rs (and Rv) and result in a gas cap forming in undersaturated cases with a small initial timestep. This was not an issue for restart cases. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">If the oil phase is not active, then if the gas phase is active the gas pressure will now be output to the RFT file otherwise if the water phase is active the water pressure will now be output (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7473" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7473</text:a>). Previously, if the oil phase was not active then the pressures output to the RFT file were zero, for example in two-phase gas-water runs. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The simulator now ensures that the TUNING and TUNINGDP keywords are applied correctly in restart cases run with the command line options --sched-restart=true and --enable-tuning=true (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7466" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7466</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">An error is now output if arithmetic operators are found in the Boolean condition that triggers an ACTIONX block (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5419" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5419</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Old VTK output files are now also deleted when a case is re-run (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7254" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7254</text:a>). Previously, only old ECL output files were deleted when a case was re-run. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">Previously, runs that failed before completing a single non-linear iteration resulted in a segmentation fault if the command line option --output-extra-convergence-info had been used (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7257" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7257</text:a>). These runs now exit as intended with the "Solver failed to converge" error. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">A more informative diagnostic message including the cell index is now generated if a cell's storage-derivative matrix is singular (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7264" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7264</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The correct ROCK table dimensions are now written to the Init file when this table is absent from the input deck (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5348" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5348</text:a>). </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">State rollback is now enabled by default (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7495" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7495</text:a>). This addresses an issue where the simulator would not reset the state to exactly the start-of-timestep state when performing a timestep cut. With this flag enabled (now by default) this is done properly, giving improved reliability of for example the save/load restarting feature. One caveat remaining is that default linear solver behaviour is to only rebuild the preconditioner fully every 40 linear solves, that counter is not reset to zero when cutting the timestep, and also it is not preserved in restart files. To obtain perfectly matching reruns requires for now the more expensive rebuilding of the preconditioner every linear solve, --cpr-reuse-setup=0. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The quasi-IMPES weights calculator now reads the current matrix at call time, as is done by the true-IMPES calculator, rather than making unnecessary copies (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-simulators/pull/7541" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#7541</text:a>). This gives a reduction in linear solve time of up to 10%. </text:p>
+         </text:list-item>
+         <text:list-item>
+          <text:p text:style-name="_40_TextBody">The wellgraph utility has been extended to support generating well/group graphs for restart runs (<text:a xlink:type="simple" xlink:href="https://github.com/OPM/opm-common/pull/5311" text:style-name="Internet_20_link" text:visited-style-name="Visited_20_Internet_20_Link">#5311</text:a>). </text:p>
          </text:list-item>
         </text:list>
        </text:list-item>
