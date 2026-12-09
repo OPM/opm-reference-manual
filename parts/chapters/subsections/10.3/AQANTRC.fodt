@@ -987,6 +987,27 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
    <style:text-properties fo:font-style="italic" style:font-style-asian="italic" style:font-style-complex="italic"/>
   </style:style>
   <style:style style:name="Default_20_Paragraph_20_Font" style:display-name="Default Paragraph Font" style:family="text"/>
+  <style:style style:name="Bold" style:family="text">
+   <style:text-properties fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="BoldItalic" style:family="text" style:parent-style-name="Bold">
+   <style:text-properties fo:font-style="italic"/>
+  </style:style>
+  <style:style style:name="BoldUnderline" style:family="text" style:parent-style-name="Bold">
+   <style:text-properties style:text-underline-style="solid" style:text-underline-width="auto" style:text-underline-color="font-color"/>
+  </style:style>
+  <style:style style:name="Italic" style:family="text">
+   <style:text-properties fo:font-style="italic"/>
+  </style:style>
+  <style:style style:name="Underline" style:family="text">
+   <style:text-properties style:text-underline-style="solid" style:text-underline-width="auto" style:text-underline-color="font-color"/>
+  </style:style>
+  <style:style style:name="Sub" style:family="text">
+   <style:text-properties style:text-position="sub 58%"/>
+  </style:style>
+  <style:style style:name="Super" style:family="text">
+   <style:text-properties style:text-position="super 58%"/>
+  </style:style>
   <style:style style:name="Expression" style:family="text">
    <style:text-properties style:font-name="Liberation Serif" fo:font-family="&apos;Liberation Serif&apos;" fo:font-size="10pt" fo:letter-spacing="0.035cm" fo:font-style="italic"/>
   </style:style>
@@ -1002,6 +1023,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
   <style:style style:name="ExpressionSuper" style:family="text" style:parent-style-name="Expression">
    <style:text-properties style:text-position="42% 58%" fo:letter-spacing="normal"/>
   </style:style>
+  <style:style style:name="NotKeyword" style:family="text"/>  
   <style:style style:name="Graphics" style:family="graphic">
    <style:graphic-properties svg:width="0.33cm" fo:min-height="0.33cm" text:anchor-type="paragraph" svg:x="0cm" svg:y="0cm" fo:margin-left="0cm" fo:margin-right="0cm" fo:margin-top="0cm" fo:margin-bottom="0cm" style:run-through="foreground" style:wrap="none" style:vertical-pos="from-top" style:vertical-rel="paragraph-content" style:horizontal-pos="from-left" style:horizontal-rel="paragraph-content" fo:background-color="transparent" draw:fill="none" draw:fill-color="#99ccff" fo:padding="0.051cm" fo:border="0.06pt solid #000000" style:shadow="#000000 0.178cm 0.178cm" draw:shadow-opacity="100%">
     <style:columns fo:column-count="1" fo:column-gap="0cm"/>
@@ -4304,8 +4326,8 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents_20_Center">Gas: UNITS/Mscf</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2084.A2" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents_20_Center">Liquid: UNITS/sm3</text:p>
-       <text:p text:style-name="_40_Table_20_Contents_20_Center">Gas: UNITS/sm3</text:p>
+       <text:p text:style-name="_40_Table_20_Contents_20_Center">Liquid: UNITS/sm<text:span text:style-name="Super">3</text:span></text:p>
+       <text:p text:style-name="_40_Table_20_Contents_20_Center">Gas: UNITS/sm<text:span text:style-name="Super">3</text:span></text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2084.A2" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents_20_Center">Liquid: UNITS/scc</text:p>
