@@ -973,6 +973,43 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
    <style:text-properties fo:font-style="italic" style:font-style-asian="italic" style:font-style-complex="italic"/>
   </style:style>
   <style:style style:name="Default_20_Paragraph_20_Font" style:display-name="Default Paragraph Font" style:family="text"/>
+  <style:style style:name="Bold" style:family="text">
+   <style:text-properties fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="BoldItalic" style:family="text" style:parent-style-name="Bold">
+   <style:text-properties fo:font-style="italic"/>
+  </style:style>
+  <style:style style:name="BoldUnderline" style:family="text" style:parent-style-name="Bold">
+   <style:text-properties style:text-underline-style="solid" style:text-underline-width="auto" style:text-underline-color="font-color"/>
+  </style:style>
+  <style:style style:name="Italic" style:family="text">
+   <style:text-properties fo:font-style="italic"/>
+  </style:style>
+  <style:style style:name="Underline" style:family="text">
+   <style:text-properties style:text-underline-style="solid" style:text-underline-width="auto" style:text-underline-color="font-color"/>
+  </style:style>
+  <style:style style:name="Sub" style:family="text">
+   <style:text-properties style:text-position="sub 58%"/>
+  </style:style>
+  <style:style style:name="Super" style:family="text">
+   <style:text-properties style:text-position="super 58%"/>
+  </style:style>
+  <style:style style:name="Expression" style:family="text">
+   <style:text-properties style:font-name="Liberation Serif" fo:font-family="&apos;Liberation Serif&apos;" fo:font-size="10pt" fo:letter-spacing="0.035cm" fo:font-style="italic"/>
+  </style:style>
+  <style:style style:name="ExpressionRegular" style:family="text" style:parent-style-name="Expression">
+   <style:text-properties fo:font-style="normal"/>
+  </style:style>
+  <style:style style:name="ExpressionBold" style:family="text" style:parent-style-name="Expression">
+   <style:text-properties fo:font-style="normal" fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="ExpressionSub" style:family="text" style:parent-style-name="Expression">
+   <style:text-properties style:text-position="-20% 58%" fo:letter-spacing="normal"/>
+  </style:style>
+  <style:style style:name="ExpressionSuper" style:family="text" style:parent-style-name="Expression">
+   <style:text-properties style:text-position="42% 58%" fo:letter-spacing="normal"/>
+  </style:style>
+  <style:style style:name="NotKeyword" style:family="text"/>  
   <style:style style:name="Graphics" style:family="graphic">
    <style:graphic-properties svg:width="0.33cm" fo:min-height="0.33cm" text:anchor-type="paragraph" svg:x="0cm" svg:y="0cm" fo:margin-left="0cm" fo:margin-right="0cm" fo:margin-top="0cm" fo:margin-bottom="0cm" style:run-through="foreground" style:wrap="none" style:vertical-pos="from-top" style:vertical-rel="paragraph-content" style:horizontal-pos="from-left" style:horizontal-rel="paragraph-content" fo:background-color="transparent" draw:fill="none" draw:fill-color="#99ccff" fo:padding="0.051cm" fo:border="0.06pt solid #000000" style:shadow="#000000 0.178cm 0.178cm" draw:shadow-opacity="100%">
     <style:columns fo:column-count="1" fo:column-gap="0cm"/>
@@ -4454,7 +4491,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="P46">LIQMOD</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table972.C3" office:value-type="string">
-       <text:p text:style-name="P42">A defined character string that specifies the <text:span text:style-name="T20">thermal mixing model for CO2 in the liquid phase</text:span>, and should be set to one of the following:</text:p>
+       <text:p text:style-name="P42">A defined character string that specifies the <text:span text:style-name="T20">thermal mixing model for CO<text:span text:style-name="Sub">2</text:span> in the liquid phase</text:span>, and should be set to one of the following:</text:p>
        <text:list xml:id="list144515367482682" text:continue-list="list669254681" text:style-name="_40_NumberedListTable">
         <text:list-item text:start-value="1">
          <text:p text:style-name="P67"><text:span text:style-name="T20">NONE</text:span>: <text:span text:style-name="T20">do not account for CO</text:span><text:span text:style-name="T23">2</text:span><text:span text:style-name="T20"> in brine</text:span>, </text:p>
@@ -4508,7 +4545,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
       <table:covered-table-cell/>
      </table:table-row>
     </table:table>
-    <text:p text:style-name="P39">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.343.1</text:sequence>: <text:span text:style-name="T20"><text:a xlink:href="#REF_HEADING_KEYWORD_THCO2MIX_8_3">THCO2MIX</text:a></text:span> Keyword Description</text:p>
+    <text:p text:style-name="P39">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.343.1</text:sequence>: <text:span text:style-name="NotKeyword">THCO2MIX</text:span> Keyword Description</text:p>
     <text:h text:style-name="P38" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32169_370116838835"/>Example<text:bookmark-end text:name="__RefHeading___Toc32169_370116838835"/></text:h>
     <text:p text:style-name="P37">The <text:span text:style-name="T20">following</text:span> example <text:span text:style-name="T20">specifies the default thermal mixing models for salt in the liquid phase, CO</text:span><text:span text:style-name="T23">2</text:span><text:span text:style-name="T20"> in the liquid phase, and vaporized water in the gas phase</text:span>. </text:p>
     <text:p text:style-name="P36">--</text:p>
