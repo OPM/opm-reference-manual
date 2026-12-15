@@ -4156,6 +4156,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Description</text:h>
     <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_LAME_6_3">LAME</text:a> keyword defines Lame&apos;s First Parameter for all grid cells in the model. The keyword should only be used if the OPM Flow&apos;s Geomechanics model has been activated using the <text:a xlink:href="#REF_HEADING_KEYWORD_MECH_5_3">MECH</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_LAME_6_3">LAME</text:a> keyword should be used in combination with the <text:a xlink:href="#REF_HEADING_KEYWORD_SMODULUS_6_3">SMODULUS</text:a> keyword. Alternatively, see the <text:a xlink:href="#REF_HEADING_KEYWORD_PRATIO_6_3">PRATIO</text:a> and <text:a xlink:href="#REF_HEADING_KEYWORD_YMODULE_6_3">YMODULE</text:a> keywords.</text:p>
     <text:p text:style-name="_40_TextBody">This is an OPM Flow specific keyword that is not supported by the commercial simulator.</text:p>
     <table:table table:name="Table2084" table:style-name="Table2084">
      <table:table-column table:style-name="Table2084.A"/>
@@ -4244,14 +4245,18 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.359.1</text:sequence>: LAME Keyword Description</text:p>
     <text:p text:style-name="_40_TextBody"/>
-    <text:p text:style-name="_40_TextBody">See also the <text:a xlink:href="#REF_HEADING_KEYWORD_BIOTCOEF_6_3">BIOTCOEF</text:a> and <text:a xlink:href="#REF_HEADING_KEYWORD_SMODULUS_6_3">SMODULUS</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc38674_784232322">GRID</text:a> section.</text:p>
+    <text:p text:style-name="_40_TextBody">See also the <text:a xlink:href="#REF_HEADING_KEYWORD_BIOTCOEF_6_3">BIOTCOEF</text:a> and <text:a xlink:href="#REF_HEADING_KEYWORD_POELCOEF_6_3">POELCOEF</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc38674_784232322">GRID</text:a> section.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines Lame&apos;s First Parameter for each cell in a 300 cell model.</text:p>
+    <text:p text:style-name="_40_TextBody">The following example defines Lame&apos;s First Parameter and the Shear Modulus (Lame&apos;s Second Parameter) for each cell in a 300 cell model.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">--<text:s text:c="7"/>LAME&apos;S FIRST PARAMETER</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">LAME</text:p>
-    <text:p text:style-name="_40_Example"><text:s text:c="9"/>300*4.0 /</text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="9"/>300*4.0 /</text:p>    <text:p text:style-name="_40_Example">--</text:p>
+    <text:p text:style-name="_40_Example">--<text:s text:c="7"/>SHEAR MODULUS (LAME&apos;S SECOND PARAMETER)</text:p>
+    <text:p text:style-name="_40_Example">--</text:p>
+    <text:p text:style-name="_40_Example">SMODULUS</text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="9"/>300*3.5 /</text:p>
     <text:p text:style-name="_40_Example"/>
    </text:section>
   </office:text>
