@@ -4179,7 +4179,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32167_370116838837"/>Description<text:bookmark-end text:name="__RefHeading___Toc32167_370116838837"/></text:h>
-    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_FIELDSEP_10_3">FIELDSEP</text:a> keyword defines a field separator, which is used to evaluate the separator oil and gas in place. A multistage field separator may be defined by using multiple records, where each record defines a different separator stage.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_FIELDSEP_10_3">FIELDSEP</text:a> keyword defines a field separator, which is used to evaluate the separator oil and gas in place. Enter one record per stage in strictly increasing order of stage number.</text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
     <text:p text:style-name="_40_TextBody">This keyword is not supported by OPM Flow but has no effect on the results so it will be ignored.</text:p>
     <table:table table:name="Table2000" table:style-name="Table2000">
@@ -4340,7 +4340,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents">An integer that defines the K-value table number to be used for the field separator stage. </text:p>
-       <text:p text:style-name="_40_Table_20_Contents">If KVAL_TABLE_NUM is greater than zero then the corresponding K-value table will used. </text:p>
+       <text:p text:style-name="_40_Table_20_Contents">If KVAL_TABLE_NUM is greater than zero then the corresponding K-value table will be used. </text:p>
        <text:p text:style-name="_40_Table_20_Contents">If KVAL_TABLE_NUM equals zero then an equation of state calculation will be used rather than a K-value table. </text:p>
       </table:table-cell>
       <table:covered-table-cell/>
@@ -4358,7 +4358,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents">An integer that defines the gas plant table number to be used for the field separator stage.</text:p>
-       <text:p text:style-name="_40_Table_20_Contents">If GAS_PLANT_TABLE_NUM is greater than zero then the corresponding gas plant table will used. </text:p>
+       <text:p text:style-name="_40_Table_20_Contents">If GAS_PLANT_TABLE_NUM is greater than zero then the corresponding gas plant table will be used. </text:p>
        <text:p text:style-name="_40_Table_20_Contents">If GAS_PLANT_TABLE_NUM equals zero then an equation of state calculation will be used rather than a gas plant table. </text:p>
       </table:table-cell>
       <table:covered-table-cell/>
@@ -4473,7 +4473,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_TextBody">See also the FIPSEP keyword that can be used to define different region separators for each fluid in place region to be used when calculating the fluid in place volume for each region. Note that since the fluid in place volume for the field is calculated using the field separator this may not be the same as the sum of the region fluid in place volumes if the region separators are different from the field separator.</text:p>
     <text:p text:style-name="_40_TextBody">See also the WSEPCOND, SEPCOND, and STCOND keywords that can be used to define produced volumes at surface conditions. </text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines a two stage field separator to be used to calculate the separator volumes of oil and gas in place for the field.</text:p>
+    <text:p text:style-name="_40_TextBody">This two-stage separator uses surface equation of state number 2 in the last stage. It assumes at least two surface equations of state.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">--<text:s text:c="6"/> DEFINE A FIELD SEPARATOR</text:p>
     <text:p text:style-name="_40_Example">--</text:p>

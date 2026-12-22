@@ -4245,7 +4245,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents">A positive integer less than or equal to the number of compositional components (<text:span text:style-name="Expression">N</text:span>), as defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, that defines the lower component index for the range that identifies the heavy fractions.</text:p>
-       <text:p text:style-name="_40_Table_20_Contents">The default value is the equal to the number of compositional components.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">The default value is equal to the number of compositional components.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4262,7 +4262,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents">A positive integer less than or equal to the number of compositional components (<text:span text:style-name="Expression">N</text:span>), as defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, that defines the upper component index for the range that identifies the heavy fractions.</text:p>
-       <text:p text:style-name="_40_Table_20_Contents">The default value is the equal to the number of compositional components.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">The default value is equal to the number of compositional components.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4306,10 +4306,10 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Notes_20_Title">Notes:</text:p>
        <text:list text:style-name="_40_NumberedListTable">
         <text:list-item text:start-value="1">
-         <text:p text:style-name="_40_Table_20_Notes">The DATA table can contain any number of sets of values. Each set of values should contain <text:span text:style-name="Expression">N</text:span> + 1 values for each mole fraction of the heavy fraction. Only one set of values is required if the recovery factors are independent of the mole fraction of the heavy fraction.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">Each row contains <text:span text:style-name="Expression">N</text:span> + 1 fractions between zero and one. The heavy component mole fraction must increase strictly down the first column. Use one row for constant recovery factors.</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">The keyword is terminated by a “/”.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">Enter one record per table. End each record with a “/” and end the keyword with a further “/”.</text:p>
         </text:list-item>
        </text:list>
       </table:table-cell>
@@ -4324,7 +4324,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_TextBody"/>
     <text:p text:style-name="_40_TextBody">See also the GPTABLEN keyword that can be used to define the oil and NGL recovery factors, and the GPTABLE3 keyword that can be used to define the oil, NGL, and gas recovery factors. These keywords can be used in the <text:a xlink:href="#__RefHeading___Toc43947_784232322">SOLUTION</text:a> and <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> sections.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines the gas plant oil recovery factors for a model with three compositional components at heavy fraction mole fractions of 0.0 and 0.2 where the heavy fraction is represented by component three.</text:p>
+    <text:p text:style-name="_40_TextBody">This example uses three components. Component three is the heavy fraction. Allow at least two rows per table using <text:a xlink:href="#REF_HEADING_KEYWORD_GPTDIMS_5_3">GPTDIMS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>DEFINE GAS PLANT RECOVERY FACTOR TABLES</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
@@ -4334,7 +4334,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>1 <text:s text:c="7"/>3 <text:s text:c="7"/>3</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>ZHEAVY <text:s text:c="2"/>COMP1 <text:s text:c="3"/>COMP2 <text:s text:c="3"/>COMP3</text:p>
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.0 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.15 <text:s text:c="3"/>1.00</text:p>
-    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.20 <text:s text:c="3"/>1.00</text:p>
+    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.20 <text:s text:c="3"/>1.00 /</text:p>
     <text:p text:style-name="_40_Example">/</text:p>
    </text:section>
   </office:text>
