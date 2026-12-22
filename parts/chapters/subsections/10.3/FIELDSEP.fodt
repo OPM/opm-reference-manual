@@ -4470,8 +4470,8 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.340.1</text:sequence>: <text:span text:style-name="NotKeyword">FIELDSEP</text:span> Keyword Description</text:p>
     <text:p text:style-name="_40_TextBody"/>
-    <text:p text:style-name="_40_TextBody">See also the FIPSEP keyword that can be used to define different region separators for each fluid in place region to be used when calculating the fluid in place volume for each region. Note that since the fluid in place volume for the field is calculated using the field separator this may not be the same as the sum of the region fluid in place volumes if the region separators are different from the field separator.</text:p>
-    <text:p text:style-name="_40_TextBody">See also the WSEPCOND, SEPCOND, and STCOND keywords that can be used to define produced volumes at surface conditions. </text:p>
+    <text:p text:style-name="_40_TextBody">The commercial simulator can assign separators to individual regions using FIPSEP. If they differ from the field separator, the regional volumes may not sum to the field volume.</text:p>
+    <text:p text:style-name="_40_TextBody">The commercial simulator uses WSEPCOND, SEPCOND and STCOND to define surface conditions for produced volumes.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
     <text:p text:style-name="_40_TextBody">This two-stage separator uses surface equation of state number 2 in the last stage. It assumes at least two surface equations of state.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>

@@ -4132,7 +4132,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32167_370116838837"/>Description<text:bookmark-end text:name="__RefHeading___Toc32167_370116838837"/></text:h>
     <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_FACTLI_8_3">FACTLI</text:a> keyword scales the result of the Li critical temperature correlation<text:note text:id="ftn999" text:note-class="footnote"><text:note-citation>1</text:note-citation><text:note-body><text:p text:style-name="Footnote">Li, C.. (1971). Critical Temperature Estimation for Simple Mixtures. Canadian Journal of Chemical Engineering - CAN J CHEM ENG. 49. 709-710. 10.1002/cjce.5450490529.</text:p></text:note-body></text:note> for each equilibration region in a compositional simulation. In OPM Flow the multiplier defaults to 1.0 in every region. This keyword should only be used if the compositional mode has been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">OPM Flow does not scale the Li correlation. It reports an error for any multiplier other than 1.0.</text:p>
+    <text:p text:style-name="_40_TextBody">OPM Flow rejects multipliers other than 1.0. See the <text:a xlink:href="#RELEASE_2026_10_FACTLI">2026-10 release notes</text:a>.</text:p>
     <table:table table:name="Table2000" table:style-name="Table2000">
      <table:table-column table:style-name="Table2000.A"/>
      <table:table-column table:style-name="Table2000.B"/>
@@ -4223,7 +4223,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_TextBody">The Li critical temperature correlation is used to determine whether a single phase fluid should be treated as an oil or a gas if no bubble point or dew point pressure can be found. In this case the fluid is treated as a gas if the reservoir temperature is greater than the critical temperature. Multipliers less than one mean that the fluid is more likely to be treated as a gas.</text:p>
     <text:p text:style-name="_40_TextBody">See also the <text:a xlink:href="#__RefHeading___Toc135617_1317547213">EQUIL</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc43947_784232322">SOLUTION</text:a> section that can be used to define the equilibration parameters.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">This example specifies multipliers for three equilibration regions in the commercial simulator.</text:p>
+    <text:p text:style-name="_40_TextBody">The commercial simulator example below uses three regions. In OPM Flow, omit <text:a xlink:href="#REF_HEADING_KEYWORD_FACTLI_8_3">FACTLI</text:a> or specify 3*1.0 / for these regions.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">--<text:s text:c="1"/>LI<text:s text:c="1"/>CRITICAL<text:s text:c="1"/>TEMPERATURE<text:s text:c="1"/>CORRELATION<text:s text:c="1"/>MULTIPLIER</text:p>
     <text:p text:style-name="_40_Example">--</text:p>

@@ -4366,7 +4366,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
       </table:table-cell>
       <table:table-cell table:style-name="Table2309.C2" table:number-columns-spanned="3" office:value-type="string">
        <text:p text:style-name="P1158">A row vector, with each item representing a compositional component mole fraction for a given component. <text:s/></text:p>
-       <text:p text:style-name="P1158">Mole fractions must be non-negative and sum to one. OPM Flow normalizes sums within 0.001 of one and rejects larger deviations.</text:p>
+       <text:p text:style-name="P1158">Mole fractions must be finite, non-negative and sum to one. OPM Flow rejects sums that differ from one by more than 0.001. Otherwise it normalizes the fractions and warns if the difference exceeds floating-point roundoff.</text:p>
        <text:p text:style-name="P1157">Enter the fractions in component order. <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> sets the number of components. If specified, <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1">NCOMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a> must agree. A defaulted fraction (1*) and any omitted trailing fractions are zero.</text:p>
        <text:p text:style-name="P1156">The gas-water storage model described here has two components.</text:p>
       </table:table-cell>
