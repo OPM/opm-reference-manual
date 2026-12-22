@@ -4952,16 +4952,16 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents">An integer value that sets the initialization option for when vaporized water is present in the run, as activated by the <text:a xlink:href="#__RefHeading___Toc317543_3149455253">VAPWAT</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section. Note this is an OPM Flow specific parameter for use with simulator&apos;s Vaporized Water Model.</text:p>
        <text:list text:style-name="_40_NumberedListTable">
         <text:list-item text:start-value="1">
-         <text:p text:style-name="_40_Table_20_Notes">A positive value of EQLOPT6 results in the vaporized water-gas ratio being calculated from data entered on the <text:a xlink:href="#__RefHeading___Toc137367_13175472131">RVWVD</text:a> keyword (vaporized water-gas ratio versus depth table). If this option is selected, then the <text:a xlink:href="#__RefHeading___Toc137367_13175472131">RVWVD</text:a> keyword must be present in the input deck</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">A positive value of EQLOPT6 results in the vaporized water-gas ratio being calculated from data entered on the <text:a xlink:href="#__RefHeading___Toc137367_13175472131">RVWVD</text:a> keyword (vaporized water-gas ratio versus depth table). If this option is selected, then the <text:a xlink:href="#__RefHeading___Toc137367_13175472131">RVWVD</text:a> keyword must be present in the input deck.</text:p>
         </text:list-item>
        </text:list>
        <text:p text:style-name="P16022">Note that the allocation of multiple <text:a xlink:href="#__RefHeading___Toc137367_13175472131">RVWVD</text:a> tables to each grid cell is through the <text:a xlink:href="#__RefHeading___Toc73734_2752266063">EQLNUM</text:a> keyword and not the <text:a xlink:href="#__RefHeading___Toc68366_2752266063">PVTNUM</text:a> keyword. </text:p>
        <text:list xml:id="list105917525948841" text:continue-numbering="true" text:style-name="_40_NumberedListTable">
         <text:list-item>
-         <text:p text:style-name="P19570">A zero value of EQLOPT6 results in the vaporized water-gas ratio being set to the saturated vaporized water-gas ratio at the GOC. In this case <text:span text:style-name="NotKeyword">DATUM</text:span> must be equal GASCONT and the <text:a xlink:href="#__RefHeading___Toc137367_13175472131">RVWVD</text:a> keyword may be omitted.</text:p>
+         <text:p text:style-name="P19570">If EQLOPT6 is zero, <text:a xlink:href="#__RefHeading___Toc137367_13175472131">RVWVD</text:a> may be omitted. To use the saturated vaporized water-gas ratio at the contact, set <text:span text:style-name="NotKeyword">DATUM</text:span> to GASCONT (gas-oil contact) when oil is active or to WATCONT (gas-water contact) in gas-water runs. If <text:span text:style-name="NotKeyword">DATUM</text:span> differs from the applicable contact depth, OPM Flow issues a warning and sets the ratio to zero throughout the equilibration region.</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">A negative value of EQLOPT6 results in the same option for when EQLOPT6 is zero.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">A negative value of EQLOPT6 has the same effect as zero.</text:p>
         </text:list-item>
        </text:list>
        <text:p text:style-name="_40_Table_20_Contents">EQLOPT6 is ignored if there is no vaporized water in the run.</text:p>

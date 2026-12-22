@@ -4370,21 +4370,21 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1"/>Description<text:bookmark-end text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1"/></text:h>
     <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> keyword specifies the injection gas for a well. Define the stream with <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section. In the commercial compositional simulator, a well can inherit a group stream defined by <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> in <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a>. A stream specified for the well overrides the group stream without changing group rate control. Use <text:a xlink:href="#REF_HEADING_KEYWORD_WINJOIL_12_3">WINJOIL</text:a> for oil injection.</text:p>
-    <text:p text:style-name="_40_TextBody">The keyword is currently only supported if the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and the <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> (or <text:a xlink:href="#__RefHeading___Toc38607_2267116897">GAS</text:a> and <text:a xlink:href="#__RefHeading___Toc38611_2267116897">WATER</text:a>) keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section have also been activated for the gas-water two component model.</text:p>
+    <text:p text:style-name="_40_TextBody">For two-component gas-water storage in packaged flow, specify <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> (or <text:a xlink:href="#__RefHeading___Toc38607_2267116897">GAS</text:a> and <text:a xlink:href="#__RefHeading___Toc38611_2267116897">WATER</text:a>) in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
     <table:table table:name="Table2311" table:style-name="Table2311">
      <table:table-column table:style-name="Table2311.A"/>
      <table:table-header-rows>
       <table:table-row table:style-name="Table2311.1">
        <table:table-cell table:style-name="Table2311.A1" office:value-type="string">
         <text:p text:style-name="P10235">Note</text:p>
-        <text:p text:style-name="P10198">In the two-component <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> model, OPM Flow parses <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> but ignores the stream composition.</text:p>
-        <text:p text:style-name="P10210">The experimental flow_comp simulator uses the specified stream for gas injection.</text:p>
+        <text:p text:style-name="P10198">In this storage model, flow parses <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> but ignores the stream composition.</text:p>
+        <text:p text:style-name="P10210">The experimental flow_comp simulator uses the specified stream for gas injection. Specify <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> without <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> or <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a>.</text:p>
        </table:table-cell>
       </table:table-row>
      </table:table-header-rows>
     </table:table>
     <text:p text:style-name="_40_TextBody"/>
-    <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
+    <text:p text:style-name="_40_TextBody">The packaged flow simulator does not support general compositional modeling.</text:p>
     <table:table table:name="Table2312" table:style-name="Table2312">
      <table:table-column table:style-name="Table2312.A"/>
      <table:table-column table:style-name="Table2312.B"/>
