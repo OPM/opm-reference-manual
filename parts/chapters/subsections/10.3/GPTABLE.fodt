@@ -4309,7 +4309,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
          <text:p text:style-name="_40_Table_20_Notes">Each row contains <text:span text:style-name="Expression">N</text:span> + 1 fractions between zero and one. The heavy component mole fraction must increase strictly down the first column. Use one row for constant recovery factors.</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">In OPM Flow, a single <text:a xlink:href="#REF_HEADING_KEYWORD_GPTABLE_10_3">GPTABLE</text:a> keyword can define several tables. Terminate each table with a “/”. A “/” on a separate line terminates the keyword, even for a single table.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">Each <text:a xlink:href="#REF_HEADING_KEYWORD_GPTABLE_10_3">GPTABLE</text:a> keyword defines one gas plant table. Terminate the table with a single “/”. Repeat the keyword for each additional table.</text:p>
         </text:list-item>
        </text:list>
       </table:table-cell>
@@ -4324,7 +4324,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_TextBody"/>
     <text:p text:style-name="_40_TextBody">The commercial simulator also provides GPTABLEN for oil and NGL recovery factors and GPTABLE3 for oil, NGL and gas recovery factors.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines two gas plant tables for a three-component fluid. Component three is the heavy fraction in both tables. The <text:a xlink:href="#REF_HEADING_KEYWORD_GPTDIMS_5_3">GPTDIMS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section allows for two tables with up to two rows each.</text:p>
+    <text:p text:style-name="_40_TextBody">The following example defines two gas plant tables for a three-component fluid. Component three is the heavy fraction in both tables. The <text:a xlink:href="#REF_HEADING_KEYWORD_GPTDIMS_5_3">GPTDIMS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section is assumed to specify a maximum of two tables with two rows each.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>DEFINE GAS PLANT RECOVERY FACTOR TABLES</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
@@ -4334,11 +4334,14 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>1 <text:s text:c="7"/>3 <text:s text:c="7"/>3</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>ZHEAVY <text:s text:c="2"/>COMP1 <text:s text:c="3"/>COMP2 <text:s text:c="3"/>COMP3</text:p>
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.0 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.15 <text:s text:c="3"/>1.00</text:p>
-    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.20 <text:s text:c="3"/>1.00 /</text:p>
+    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.20 <text:s text:c="3"/>1.00</text:p>
+    <text:p text:style-name="_40_Example">/</text:p>
+    <text:p text:style-name="_40_Example">GPTABLE</text:p>
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>2 <text:s text:c="7"/>3 <text:s text:c="7"/>3</text:p>
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.0 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.25 <text:s text:c="3"/>1.00</text:p>
-    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.30 <text:s text:c="3"/>1.00 /</text:p>
+    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.30 <text:s text:c="3"/>1.00</text:p>
     <text:p text:style-name="_40_Example">/</text:p>
+    <text:p text:style-name="_40_TextBody">The example uses the corrected syntax. The original OPM Flow 2026.10 parser required an additional “/” on a separate line after each table.</text:p>
    </text:section>
   </office:text>
  </office:body>
