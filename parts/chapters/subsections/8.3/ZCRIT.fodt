@@ -4186,9 +4186,9 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Description</text:h>
-    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_ZCRIT_8_3">ZCRIT</text:a> keyword defines the critical Z-factors for each of the compositional components active in the model and for each equation of state. The keyword should only be used if the compositional mode has been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_ZCRIT_8_3">ZCRIT</text:a> keyword defines the critical Z-factors for each of the compositional components active in the model and for each equation of state. If both <text:a xlink:href="#REF_HEADING_KEYWORD_ZCRIT_8_3">ZCRIT</text:a> and <text:a xlink:href="#REF_HEADING_KEYWORD_VCRIT">VCRIT</text:a> are specified, the experimental compositional simulator calculates the critical volumes from the critical Z-factors, temperatures and pressures and ignores <text:a xlink:href="#REF_HEADING_KEYWORD_VCRIT">VCRIT</text:a>. The keyword should only be used if the compositional mode has been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">This keyword is not supported by OPM Flow but it will be parsed and its data ignored.</text:p>
+    <text:p text:style-name="_40_TextBody">The packaged flow simulator ignores this keyword. The experimental flow_comp simulator uses it for reservoir fluid calculations.</text:p>
     <table:table table:name="Table2084" table:style-name="Table2084">
      <table:table-column table:style-name="Table2084.A"/>
      <table:table-column table:style-name="Table2084.B"/>
@@ -4279,20 +4279,20 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.340.1</text:sequence>: <text:span text:style-name="NotKeyword">ZCRIT</text:span> Keyword Description</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines the critical Z-factors for each component in a single three-component equation of state model.</text:p>
+    <text:p text:style-name="_40_TextBody">These three critical Z-factors correspond to the example values in <text:a xlink:href="#REF_HEADING_KEYWORD_PCRIT">PCRIT</text:a>, <text:a xlink:href="#REF_HEADING_KEYWORD_TCRIT">TCRIT</text:a> and <text:a xlink:href="#REF_HEADING_KEYWORD_VCRIT">VCRIT</text:a> in field units.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- Critical Z-factors</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">ZCRIT</text:p>
-    <text:p text:style-name="_40_Example"><text:s text:c="2"/>0.998 0.981 0.996 /</text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="2"/>0.2741 0.2872 0.2805 /</text:p>
     <text:p text:style-name="_40_Example"/>
     <text:p text:style-name="_40_TextBody">The following example defines the critical Z-factors for each component in two three-component equation of state models.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- Critical Z-factors</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">ZCRIT</text:p>
-    <text:p text:style-name="_40_Example"><text:s text:c="2"/>0.998 0.981 0.996 /</text:p>
-    <text:p text:style-name="_40_Example"><text:s text:c="2"/>0.998 0.981 0.996 /</text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="2"/>0.2741 0.2872 0.2805 /</text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="2"/>0.2741 0.2872 0.2805 /</text:p>
    </text:section>
   </office:text>
  </office:body>
