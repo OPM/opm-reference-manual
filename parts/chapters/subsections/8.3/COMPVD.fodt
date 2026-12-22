@@ -4174,7 +4174,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32167_370116838837"/>Description<text:bookmark-end text:name="__RefHeading___Toc32167_370116838837"/></text:h>
     <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_COMPVD_8_3">COMPVD</text:a> keyword defines the initial total composition versus depth tables for each equilibration region. The keyword should only be used if the compositional mode has been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">This keyword is not supported by OPM Flow but it will be parsed and its data ignored.</text:p>
+    <text:p text:style-name="_40_TextBody">The packaged flow simulator ignores this keyword. The experimental flow_comp simulator uses it for equilibration.</text:p>
     <table:table table:name="Table2000" table:style-name="Table2000">
      <table:table-column table:style-name="Table2000.A"/>
      <table:table-column table:style-name="Table2000.B"/>
@@ -4249,7 +4249,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents"><text:span text:style-name="NotKeyword">ZCOMP</text:span></text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">A series of real valued columnar vectors, one for each of the N components, that together define the initial total composition (<text:span text:style-name="Expression">z</text:span><text:span text:style-name="ExpressionSub">1</text:span>, ... <text:span text:style-name="Expression">z</text:span><text:span text:style-name="ExpressionSub">N</text:span>) at each depth. The component mole fractions should be greater than or equal to zero and less than or equal to one, and should sum to one at each depth.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">A series of real valued columnar vectors, one for each of the N components, that together define the initial total composition (<text:span text:style-name="Expression">z</text:span><text:span text:style-name="ExpressionSub">1</text:span>, ... <text:span text:style-name="Expression">z</text:span><text:span text:style-name="ExpressionSub">N</text:span>) at each depth. Mole fractions must be non-negative and sum to one. OPM Flow normalizes sums within 0.001 of one and rejects larger deviations.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4295,7 +4295,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents"><text:span text:style-name="NotKeyword">PSAT</text:span></text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">A positive real valued columnar vector that defines the observed saturation pressure at each depth. This is for comparison with the calculated values only and may be set to zero if not required.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">The observed saturation pressure at each depth, for comparison only. Enter zero if no value is available.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4347,7 +4347,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.340.1</text:sequence>: <text:span text:style-name="NotKeyword">COMPVD</text:span> Keyword Description</text:p>
     <text:p text:style-name="_40_TextBody"/>
-    <text:p text:style-name="_40_TextBody">See also the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 1">ZMFVD</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a> section that can also be used to define the initial total composition versus depth.</text:p>
+    <text:p text:style-name="_40_TextBody">The experimental flow_comp simulator accepts either <text:a xlink:href="#REF_HEADING_KEYWORD_COMPVD_8_3">COMPVD</text:a> or <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 1">ZMFVD</text:a> in <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a> for each equilibration region. Do not supply both tables for the same region.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
     <text:p text:style-name="_40_TextBody">The following example defines the initial total composition versus depth tables for a compositional model with seven components, two equilibration regions and a gas-oil contact at a depth of 2574 feet.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
