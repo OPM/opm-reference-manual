@@ -4181,7 +4181,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32167_370116838837"/>Description<text:bookmark-end text:name="__RefHeading___Toc32167_370116838837"/></text:h>
     <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_GPTABLE_10_3">GPTABLE</text:a> keyword defines the gas plant oil recovery factor for each compositional component as a function of the mole fraction of the heavy fractions.</text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">OPM Flow parses these tables but does not calculate gas plant recovery. See the <text:a xlink:href="#RELEASE_2026_10_GPTABLE">2026-10 release notes</text:a>.</text:p>
+    <text:p text:style-name="_40_TextBody">OPM Flow parses these tables but does not calculate gas plant recovery.</text:p>
     <table:table table:name="Table2000" table:style-name="Table2000">
      <table:table-column table:style-name="Table2000.A"/>
      <table:table-column table:style-name="Table2000.B"/>
@@ -4228,7 +4228,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents">GAS_PLANT_TABLE_NUM</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">A positive integer less than or equal to the maximum number of gas plant tables, as defined by the MAX_GAS_PLANT_TABLES variable on the <text:a xlink:href="#REF_HEADING_KEYWORD_GPTDIMS_5_3">GPTDIMS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, that defines the gas plant table number. </text:p>
+       <text:p text:style-name="_40_Table_20_Contents">A positive integer identifying the table. OPM Flow issues a warning if this number exceeds MAX_GAS_PLANT_TABLES as specified by the <text:a xlink:href="#REF_HEADING_KEYWORD_GPTDIMS_5_3">GPTDIMS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4309,7 +4309,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
          <text:p text:style-name="_40_Table_20_Notes">Each row contains <text:span text:style-name="Expression">N</text:span> + 1 fractions between zero and one. The heavy component mole fraction must increase strictly down the first column. Use one row for constant recovery factors.</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">Enter one record per table. End each record with a “/” and end the keyword with a further “/”.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">In OPM Flow, a single <text:a xlink:href="#REF_HEADING_KEYWORD_GPTABLE_10_3">GPTABLE</text:a> keyword can define several tables. Terminate each table with a “/”. A “/” on a separate line terminates the keyword, even for a single table.</text:p>
         </text:list-item>
        </text:list>
       </table:table-cell>
@@ -4324,7 +4324,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_TextBody"/>
     <text:p text:style-name="_40_TextBody">The commercial simulator also provides GPTABLEN for oil and NGL recovery factors and GPTABLE3 for oil, NGL and gas recovery factors.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">Component three is the heavy fraction. To allow one table with two rows, specify <text:a xlink:href="#REF_HEADING_KEYWORD_GPTDIMS_5_3">GPTDIMS</text:a> with the record 1 2 / in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
+    <text:p text:style-name="_40_TextBody">The following example defines two gas plant tables for a three-component fluid. Component three is the heavy fraction in both tables. The <text:a xlink:href="#REF_HEADING_KEYWORD_GPTDIMS_5_3">GPTDIMS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section allows for two tables with up to two rows each.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>DEFINE GAS PLANT RECOVERY FACTOR TABLES</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
@@ -4335,6 +4335,9 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>ZHEAVY <text:s text:c="2"/>COMP1 <text:s text:c="3"/>COMP2 <text:s text:c="3"/>COMP3</text:p>
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.0 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.15 <text:s text:c="3"/>1.00</text:p>
     <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.20 <text:s text:c="3"/>1.00 /</text:p>
+    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>2 <text:s text:c="7"/>3 <text:s text:c="7"/>3</text:p>
+    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.0 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.25 <text:s text:c="3"/>1.00</text:p>
+    <text:p text:style-name="_40_Example"> <text:s text:c="9"/>0.2 <text:s text:c="5"/>0.00 <text:s text:c="4"/>0.30 <text:s text:c="3"/>1.00 /</text:p>
     <text:p text:style-name="_40_Example">/</text:p>
    </text:section>
   </office:text>

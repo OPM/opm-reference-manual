@@ -4289,14 +4289,14 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:h text:style-name="P18686" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2"/>Description<text:bookmark-end text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2"/></text:h>
     <text:p text:style-name="P12724">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword defines a named injection stream by its component mole fractions. Define the stream before referring to it in <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> or <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> for gas injection, or in <text:a xlink:href="#REF_HEADING_KEYWORD_WINJOIL_12_3">WINJOIL</text:a> for oil injection.</text:p>
-    <text:p text:style-name="P12724">For two-component gas-water storage in packaged flow, specify <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
+    <text:p text:style-name="P12724">For two-component gas-water storage in OPM Flow, specify <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
     <table:table table:name="Table2308" table:style-name="Table2308">
      <table:table-column table:style-name="Table2308.A"/>
      <table:table-header-rows>
       <table:table-row table:style-name="Table2308.1">
        <table:table-cell table:style-name="Table2308.A1" office:value-type="string">
         <text:p text:style-name="P10234">Note</text:p>
-        <text:p text:style-name="P10197">In this storage model, flow parses <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> but ignores the stream composition.</text:p>
+        <text:p text:style-name="P10197">In this storage model, OPM Flow parses <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> but ignores the stream composition.</text:p>
         <text:p text:style-name="P10210">The experimental flow_comp simulator uses the gas stream selected by <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a>. Specify <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> without <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> or <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a>.</text:p>
        </table:table-cell>
       </table:table-row>
@@ -4411,7 +4411,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="P14975">Table <text:sequence text:ref-name="refTable628" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">12.86</text:sequence>: WELLSTRE Keyword Description</text:p>
     <text:h text:style-name="P18686" text:outline-level="4">Example</text:h>
-    <text:p text:style-name="P12720">The following example assumes <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> 2 / in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> and defines the two component names for the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> options.</text:p>
+    <text:p text:style-name="P12720">The following example assumes that the number of components is two, as defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="P13439">-- ==============================================================================</text:p>
     <text:p text:style-name="P13439">-- </text:p>
     <text:p text:style-name="P13439">-- PROPS SECTION </text:p>
