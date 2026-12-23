@@ -4185,9 +4185,9 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32167_370116838837"/>Description<text:bookmark-end text:name="__RefHeading___Toc32167_370116838837"/></text:h>
-    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_EOSS_5_3">EOSS</text:a> keyword specifies the Equation Of State (<text:span text:style-name="NotKeyword">EOS</text:span>) to be used for each surface <text:span text:style-name="NotKeyword">EOS</text:span> region. The keyword should only be used if the compositional mode has been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_EOSS_5_3">EOSS</text:a> keyword selects the equation of state for each surface region in a compositional model (<text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a>). Specify it at most once, in either <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> or <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a>. If you omit this keyword, the surface regions inherit the reservoir equations of state. A defaulted item in an explicit record selects PR.</text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">This keyword is not supported by OPM Flow but it will be parsed and its data ignored.</text:p>
+    <text:p text:style-name="_40_TextBody">OPM Flow parses surface properties but does not use them in surface calculations.</text:p>
     <table:table table:name="Table972" table:style-name="Table972">
      <table:table-column table:style-name="Table972.A"/>
      <table:table-column table:style-name="Table972.B"/>
@@ -4254,22 +4254,23 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.51.1</text:sequence>: <text:a xlink:href="#REF_HEADING_KEYWORD_EOSS_5_3">EOSS</text:a> Keyword Description</text:p>
     <text:p text:style-name="_40_TextBody"/>
-    <text:p text:style-name="_40_TextBody">See also the <text:a xlink:href="#REF_HEADING_KEYWORD_PRCORR_8_3">PRCORR</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a> section that can be used to select the modified Peng-Robinson equation of state.</text:p>
+    <text:p text:style-name="_40_TextBody"><text:bookmark text:name="SURFACE_PROPERTY_DEFAULTS"/>When a surface keyword is omitted, each surface region inherits the values of the corresponding reservoir region. Additional surface regions use the last reservoir region. If you supply <text:a xlink:href="#REF_HEADING_KEYWORD_ACFS_8_3">ACFS</text:a>, <text:a xlink:href="#REF_HEADING_KEYWORD_MWS_8_3">MWS</text:a>, <text:a xlink:href="#REF_HEADING_KEYWORD_PCRITS_8_3">PCRITS</text:a>, <text:a xlink:href="#REF_HEADING_KEYWORD_TBOILS_8_3">TBOILS</text:a>, <text:a xlink:href="#REF_HEADING_KEYWORD_TCRITS_8_3">TCRITS</text:a>, <text:a xlink:href="#REF_HEADING_KEYWORD_VCRITS_8_3">VCRITS</text:a> or <text:a xlink:href="#REF_HEADING_KEYWORD_ZCRITS_8_3">ZCRITS</text:a>, also supply the corresponding reservoir keyword (for example, <text:a xlink:href="#REF_HEADING_KEYWORD_ACF">ACF</text:a> for <text:a xlink:href="#REF_HEADING_KEYWORD_ACFS_8_3">ACFS</text:a>).</text:p>
+    <text:p text:style-name="_40_TextBody">In an explicit record, defaulted <text:a xlink:href="#REF_HEADING_KEYWORD_BICS_8_3">BICS</text:a> and <text:a xlink:href="#REF_HEADING_KEYWORD_SSHIFTS_8_3">SSHIFTS</text:a> entries are zero. Defaulted <text:a xlink:href="#REF_HEADING_KEYWORD_OMEGAAS_8_3">OMEGAAS</text:a> and <text:a xlink:href="#REF_HEADING_KEYWORD_OMEGABS_8_3">OMEGABS</text:a> entries use the constants for the surface equation of state. See also <text:a xlink:href="#REF_HEADING_KEYWORD_PRCORR_8_3">PRCORR</text:a> for modified Peng-Robinson.</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32169_370116838835"/>Example<text:bookmark-end text:name="__RefHeading___Toc32169_370116838835"/></text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines Peng-Robinson as the Equation of State for a model with a single surface <text:span text:style-name="NotKeyword">EOS</text:span> region.</text:p>
+    <text:p text:style-name="_40_TextBody">The first example selects Peng-Robinson for one surface region.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>SPECIFY SURFACE EQUATION OF STATE <text:s text:c="54"/></text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">EOSS <text:s text:c="73"/></text:p>
     <text:p text:style-name="_40_Example"><text:s text:c="9"/>PR <text:s text:c="36"/>/ <text:s text:c="10"/></text:p>
     <text:p text:style-name="_40_Example"/>
-    <text:p text:style-name="_40_TextBody">The following example defines Peng-Robinson as the Equation of State for surface <text:span text:style-name="NotKeyword">EOS</text:span> region one, and Soave-Redlich-Kwong as the Equation of State for surface <text:span text:style-name="NotKeyword">EOS</text:span> region two in a model with two surface <text:span text:style-name="NotKeyword">EOS</text:span> regions.</text:p>
+    <text:p text:style-name="_40_TextBody">The second selects Peng-Robinson for region one and Soave-Redlich-Kwong for region two.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>SPECIFY SURFACE EQUATION OF STATE <text:s text:c="54"/></text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">EOSS <text:s text:c="73"/></text:p>
     <text:p text:style-name="_40_Example"><text:s text:c="9"/>PR <text:s text:c="36"/>/ <text:s text:c="10"/></text:p>
-    <text:p text:style-name="_40_Example"><text:s text:c="9"/>RK <text:s text:c="36"/>/ <text:s text:c="10"/></text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="9"/>SRK <text:s text:c="35"/>/ <text:s text:c="10"/></text:p>
    </text:section>
   </office:text>
  </office:body>

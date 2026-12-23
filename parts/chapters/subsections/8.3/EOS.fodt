@@ -4373,9 +4373,9 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32167_370116838837"/>Description<text:bookmark-end text:name="__RefHeading___Toc32167_370116838837"/></text:h>
-    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_EOS_5_3">EOS</text:a> keyword specifies the Equation Of State (<text:span text:style-name="NotKeyword">EOS</text:span>) to be used for each <text:span text:style-name="NotKeyword">EOS</text:span> region. The keyword should only be used if the compositional mode has been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
-    <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">This keyword is not supported by OPM Flow but it will be parsed and its data ignored.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_EOS_5_3">EOS</text:a> keyword selects the reservoir equation of state for each region in a compositional model (<text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a>). Specify it at most once, in either <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> or <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a>. The default is Peng-Robinson (PR).</text:p>
+    <text:p text:style-name="_40_TextBody">OPM Flow ignores this keyword.</text:p>
+    <text:p text:style-name="_40_TextBody">In 2026.10, the experimental flow_comp simulator uses the equation of state and fluid properties of the first <text:span text:style-name="NotKeyword">EOS</text:span> region throughout the reservoir.</text:p>
     <table:table table:name="Table972" table:style-name="Table972">
      <table:table-column table:style-name="Table972.A"/>
      <table:table-column table:style-name="Table972.B"/>
@@ -4415,7 +4415,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
          <text:p text:style-name="_40_Table_20_Contents">SRK: Soave-Redlich-Kwong, or</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Contents">ZJ: Zudkevitch-Joffe-Redlich-Kwong.</text:p>
+         <text:p text:style-name="_40_Table_20_Contents">ZJ: Zudkevitch-Joffe-Redlich-Kwong (parsed but unsupported by flow_comp).</text:p>
         </text:list-item>
        </text:list>
       </table:table-cell>
@@ -4451,13 +4451,13 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example">EOS <text:s text:c="74"/></text:p>
     <text:p text:style-name="_40_Example"><text:s text:c="9"/>PR <text:s text:c="36"/>/ <text:s text:c="10"/></text:p>
     <text:p text:style-name="_40_Example"/>
-    <text:p text:style-name="_40_TextBody">The following example defines Peng-Robinson as the Equation of State for <text:span text:style-name="NotKeyword">EOS</text:span> region one, and Soave-Redlich-Kwong as the Equation of State for <text:span text:style-name="NotKeyword">EOS</text:span> region two in a model with two <text:span text:style-name="NotKeyword">EOS</text:span> regions.</text:p>
+    <text:p text:style-name="_40_TextBody">This example illustrates the input syntax for two <text:span text:style-name="NotKeyword">EOS</text:span> regions. In flow_comp 2026.10, both regions use Peng-Robinson (PR).</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>SPECIFY EQUATION OF STATE <text:s text:c="62"/></text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">EOS <text:s text:c="74"/></text:p>
     <text:p text:style-name="_40_Example"><text:s text:c="9"/>PR <text:s text:c="36"/>/ <text:s text:c="10"/></text:p>
-    <text:p text:style-name="_40_Example"><text:s text:c="9"/>RK <text:s text:c="36"/>/ <text:s text:c="10"/></text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="9"/>SRK <text:s text:c="35"/>/ <text:s text:c="10"/></text:p>
    </text:section>
   </office:text>
  </office:body>

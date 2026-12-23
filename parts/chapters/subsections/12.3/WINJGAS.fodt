@@ -4369,22 +4369,22 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1"/>Description<text:bookmark-end text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1"/></text:h>
-    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> keyword defines the properties of the injection gas stream for a given well. Once a gas well stream has been defined via the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, it can be used with either the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> or <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> keywords, to set the injected gas composition. Similarly, <text:s/>if an oil well stream has been defined by <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a>, then the well stream can be used with the <text:a xlink:href="#REF_HEADING_KEYWORD_WINJOIL_12_3">WINJOIL</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, to specify the injected oil composition. <text:s/>Note that, it is not necessary to use the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> keyword for wells subordinate to a group having gas injection control, with the gas properties set by the <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section. In this case the injection stream is defined by the <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> keyword. However, if a gas injection well under group control uses the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> keyword, then this fluid, and not the group&apos;s fluid will be injected instead, at a rate controlled by the group.</text:p>
-    <text:p text:style-name="_40_TextBody">The keyword is currently only supported if the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and the <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> (or <text:a xlink:href="#__RefHeading___Toc38607_2267116897">GAS</text:a> and <text:a xlink:href="#__RefHeading___Toc38611_2267116897">WATER</text:a>) keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section have also been activated for the gas-water two component model.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> keyword specifies the injection gas for a well. Define the stream with <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section. In the commercial compositional simulator, a well can inherit a group stream defined by <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> in <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a>. A stream specified for the well overrides the group stream without changing group rate control. Use <text:a xlink:href="#REF_HEADING_KEYWORD_WINJOIL_12_3">WINJOIL</text:a> for oil injection.</text:p>
+    <text:p text:style-name="_40_TextBody">For two-component gas-water storage in OPM Flow, specify <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> (or <text:a xlink:href="#__RefHeading___Toc38607_2267116897">GAS</text:a> and <text:a xlink:href="#__RefHeading___Toc38611_2267116897">WATER</text:a>) in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
     <table:table table:name="Table2311" table:style-name="Table2311">
      <table:table-column table:style-name="Table2311.A"/>
      <table:table-header-rows>
       <table:table-row table:style-name="Table2311.1">
        <table:table-cell table:style-name="Table2311.A1" office:value-type="string">
         <text:p text:style-name="P10235">Note</text:p>
-        <text:p text:style-name="P10198">This is an OPM Flow keyword used with OPM Flow’s <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, and should not be confused with the more general version of the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> keyword used in the commercial compositional simulator.</text:p>
-        <text:p text:style-name="P10210">Secondly, although OPM Flow parses the keyword, the simulator currently ignores the data for this keyword.</text:p>
+        <text:p text:style-name="P10198">In this storage model, OPM Flow parses <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> but ignores the stream composition.</text:p>
+        <text:p text:style-name="P10210">The experimental flow_comp simulator uses the specified stream for gas injection. Specify <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> without <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> or <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a>.</text:p>
        </table:table-cell>
       </table:table-row>
      </table:table-header-rows>
     </table:table>
     <text:p text:style-name="_40_TextBody"/>
-    <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
+    <text:p text:style-name="_40_TextBody">OPM Flow does not support general compositional modeling.</text:p>
     <table:table table:name="Table2312" table:style-name="Table2312">
      <table:table-column table:style-name="Table2312.A"/>
      <table:table-column table:style-name="Table2312.B"/>
@@ -4426,7 +4426,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents_20_Center">2</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2312.B3" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">STREAM</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">FLUID</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2312.C3" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents">A defined character string that determines the properties of the injection gas, and should be set to one of the following values:</text:p>
@@ -4438,20 +4438,20 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
          <text:p text:style-name="_40_Table_20_Notes">GRUP: The well&apos;s group or upstream group injection fluid is used as the injected gas.</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">GV: This option enables the vapor production of a group, as declared via the <text:span text:style-name="NotKeyword">SOURCE</text:span> parameter on this record, to be used as the injected gas composition.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">GV: Use the vapor produced by the group named in item 3 (STREAM).</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">MIX: In this case, the gas injection composition is taken from either the WINJMIX or WINJORD keywords in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, with the name of injected fluid given by the <text:span text:style-name="NotKeyword">SOURCE</text:span> parameter on this record.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">MIX: In the commercial simulator, use the WINJMIX or WINJORD mixture named in item 3 (STREAM).</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">STREAM: Here the gas injection composition is given by <text:soft-page-break/>the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, with the name of injected fluid given by the <text:span text:style-name="NotKeyword">SOURCE</text:span> parameter on this record.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">STREAM: Use the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> stream named in item 3 (STREAM).</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">WV: This option enables the vapor production from a given well to be used as the injected gas, with the name of the well given by the <text:span text:style-name="NotKeyword">SOURCE</text:span> parameter on this record.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">WV: Use the vapor produced by the well named in item 3 (STREAM).</text:p>
         </text:list-item>
        </text:list>
        <text:p text:style-name="_40_Table_20_Contents">Only the first two characters of FLUID are significant.</text:p>
-       <text:p text:style-name="_40_Table_20_Contents">Only the STREAM and GRUP options are supported by OPM Flow.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">In OPM Flow 2026.10, specify STREAM explicitly. The schedule parser rejects GRUP, including the default.</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2312.D3" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents_20_Center">GRUP</text:p>
@@ -4462,10 +4462,10 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents_20_Center">3</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2312.B6" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents"><text:span text:style-name="NotKeyword">SOURCE</text:span></text:p>
+       <text:p text:style-name="_40_Table_20_Contents">STREAM</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2312.C6" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">A character string of up to eight characters in length, that defines the source of the gas injection stream, based on the value of STREAM. If STREAM equals GV, then source should be set to a group name. For STREAM equal to MIX or STREAM, then <text:span text:style-name="NotKeyword">SOURCE</text:span> should be set to the name of the gas stream, as defined by the WINJMIX, WINJORD, or <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keywords.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">Enter the name of the stream, mixture, group or well selected by FLUID (up to eight characters).</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2312.D4" office:value-type="string">
        <text:p text:style-name="_40_Table_20_Contents_20_Center">None</text:p>
@@ -4517,7 +4517,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable642" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">12.100</text:sequence>: WINJGAS Keyword Description</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Example</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines how to specify a two component formulation, together with defining the names of the composition components, to be used with the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> options.</text:p>
+    <text:p text:style-name="_40_TextBody">The following example assumes that the number of components is two, as defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="_40_Example">-- ==============================================================================</text:p>
     <text:p text:style-name="_40_Example">-- </text:p>
     <text:p text:style-name="_40_Example">-- PROPS SECTION </text:p>
@@ -4536,7 +4536,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example"><text:s text:c="9"/>&apos;CO2&apos;</text:p>
     <text:p text:style-name="_40_Example"><text:s text:c="9"/>&apos;H2O&apos; <text:s text:c="3"/>/</text:p>
     <text:p text:style-name="_40_Example"/>
-    <text:p text:style-name="_40_TextBody"><text:soft-page-break/>The second part of the example, defines the well stream for the above two component CO<text:span text:style-name="Sub">2</text:span> water system.</text:p>
+    <text:p text:style-name="_40_TextBody">The following records define a pure CO<text:span text:style-name="Sub">2</text:span> stream and assign it to well GI01.</text:p>
     <text:p text:style-name="_40_Example">-- ==============================================================================</text:p>
     <text:p text:style-name="_40_Example">-- </text:p>
     <text:p text:style-name="_40_Example">-- SCHEDULE SECTION </text:p>
@@ -4549,29 +4549,29 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example">-- WELL <text:s text:c="4"/>-- WELL STREAM COMPOSITIONAL COMPONENT <text:s text:c="6"/>-- </text:p>
     <text:p text:style-name="_40_Example">-- STREAM <text:s text:c="2"/>-- <text:s text:c="9"/>MOLE FRACTIONS <text:s text:c="18"/>-- <text:s text:c="8"/></text:p>
     <text:p text:style-name="_40_Example">WELLSTRE <text:s text:c="152"/></text:p>
-    <text:p text:style-name="_40_Example">&apos;C02STREAM&apos; <text:s text:c="3"/>1.000 <text:s text:c="2"/>0.000 <text:s text:c="30"/>/</text:p>
+    <text:p text:style-name="_40_Example">&apos;CO2STRM&apos; <text:s text:c="5"/>1.000 <text:s text:c="2"/>0.000 <text:s text:c="30"/>/</text:p>
     <text:p text:style-name="_40_Example">/ <text:s text:c="2"/></text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>WELL GAS INJECTION PROPERTIES <text:s text:c="53"/></text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="77"/></text:p>
-    <text:p text:style-name="_40_Example">-- WELL <text:s/>STREAM <text:s text:c="2"/>SOURCE <text:s text:c="5"/>MAKEUP <text:s text:c="2"/>SEP <text:s text:c="3"/></text:p>
-    <text:p text:style-name="_40_Example">-- NAME <text:s/>OPTION <text:s text:c="2"/>DEPTH <text:s text:c="6"/>GAS <text:s text:c="5"/>STAGE <text:s/></text:p>
+    <text:p text:style-name="_40_Example">-- WELL <text:s/>FLUID <text:s text:c="3"/>STREAM <text:s text:c="5"/>MAKEUP <text:s text:c="2"/>SEP <text:s text:c="3"/></text:p>
+    <text:p text:style-name="_40_Example">-- NAME <text:s/>OPTION <text:s text:c="2"/>NAME <text:s text:c="7"/>GAS <text:s text:c="5"/>STAGE <text:s/></text:p>
     <text:p text:style-name="_40_Example">WINJGAS <text:s text:c="111"/></text:p>
-    <text:p text:style-name="_40_Example">GI01 <text:s text:c="4"/>STREAM <text:s text:c="2"/>C02STREAM <text:s text:c="2"/>1* <text:s text:c="6"/>1* /</text:p>
+    <text:p text:style-name="_40_Example">GI01 <text:s text:c="4"/>STREAM <text:s text:c="2"/>CO2STRM <text:s text:c="4"/>1* <text:s text:c="6"/>1* /</text:p>
     <text:p text:style-name="_40_Example">/ <text:s text:c="23"/></text:p>
     <text:p text:style-name="_40_Example"/>
-    <text:p text:style-name="_40_TextBody">Here the well stream consists of 100% CO<text:span text:style-name="Sub">2</text:span> and zero water, with well GI01 using the gas injection properties as defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword and allocated via the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> keyword. </text:p>
-    <text:p text:style-name="_40_TextBody">Finally, the gas injection rate is set via the <text:a xlink:href="#__RefHeading___Toc146750_4203985108">WCONINJE</text:a> keyword as shown below.</text:p>
+    <text:p text:style-name="_40_TextBody">The stream specifies the composition. The injection controls set the target rate and pressure limit.</text:p>
+    <text:p text:style-name="_40_TextBody">The following <text:a xlink:href="#__RefHeading___Toc146750_4203985108">WCONINJE</text:a> record assumes metric units.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>WELL INJECTION CONTROLS <text:s text:c="53"/></text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="77"/></text:p>
     <text:p text:style-name="_40_Example">-- WELL <text:s/>FLUID <text:s/>OPEN/ <text:s/>CNTL <text:s/>SURF <text:s text:c="2"/>RESV <text:s text:c="2"/>BHP <text:s text:c="2"/>THP <text:s text:c="2"/>VFP <text:s text:c="14"/></text:p>
     <text:p text:style-name="_40_Example">-- NAME <text:s/>TYPE <text:s text:c="2"/>SHUT <text:s text:c="2"/>MODE <text:s/>RATE <text:s text:c="2"/>RATE <text:s text:c="2"/>PRES <text:s/>PRES <text:s/>TABLE <text:s text:c="12"/></text:p>
     <text:p text:style-name="_40_Example">WCONINJE <text:s text:c="71"/></text:p>
-    <text:p text:style-name="_40_Example">GI01 <text:s text:c="4"/>GAS <text:s text:c="3"/>OPEN <text:s text:c="2"/>RATE <text:s/>10E4 <text:s text:c="2"/>1* <text:s text:c="4"/>300 <text:s text:c="3"/>1* <text:s text:c="3"/>1* <text:s text:c="20"/>/</text:p>
+    <text:p text:style-name="_40_Example">GI01 <text:s text:c="4"/>GAS <text:s text:c="3"/>OPEN <text:s text:c="2"/>RATE <text:s/>1.0E4 <text:s/>1* <text:s text:c="4"/>300 <text:s text:c="3"/>1* <text:s text:c="3"/>1* <text:s text:c="20"/>/</text:p>
     <text:p text:style-name="_40_Example">/</text:p>
     <text:p text:style-name="_40_Example"/>
-    <text:p text:style-name="_40_TextBody">Thus, gas injector GI01 will inject 1.0 × 10<text:span text:style-name="T3853">4</text:span> m<text:span text:style-name="T3853">3</text:span> of CO<text:span text:style-name="Sub">2</text:span> per day, assuming metric units.</text:p>
+    <text:p text:style-name="_40_TextBody">The target is 10,000 standard m<text:span text:style-name="T3853">3</text:span> per day, subject to a maximum bottom-hole pressure of 300 barsa.</text:p>
    </text:section>
   </office:text>
  </office:body>

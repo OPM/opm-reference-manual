@@ -4323,21 +4323,20 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="P18673" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 1"/>Description<text:bookmark-end text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 1"/></text:h>
-    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 1">ZMFVD</text:a> keyword defines the initial total composition versus depth tables for each equilibration region. The keyword should only be used if the compositional mode has been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 1">ZMFVD</text:a> keyword specifies the initial total composition as a function of depth in each equilibration region. Set the number of components with <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
     <table:table table:name="Table2086" table:style-name="Table2086">
      <table:table-column table:style-name="Table2086.A"/>
      <table:table-header-rows>
       <table:table-row table:style-name="Table2086.1">
        <table:table-cell table:style-name="Table2086.A1" office:value-type="string">
         <text:p text:style-name="P10233">Note</text:p>
-        <text:p text:style-name="P10189">This keyword can be used with OPM Flow’s <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, and should not be confused with the more general version of the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 1">ZMFVD</text:a> keyword used in the commercial compositional simulator.</text:p>
+        <text:p text:style-name="P10189">The experimental flow_comp simulator uses <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 1">ZMFVD</text:a> for compositional equilibration without <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> or <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a>.</text:p>
        </table:table-cell>
       </table:table-row>
      </table:table-header-rows>
     </table:table>
     <text:p text:style-name="_40_TextBody"/>
-    <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">This keyword is only supported by OPM Flow if OPM Flow&apos;s two component gas-water storage model has been activated using the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
+    <text:p text:style-name="_40_TextBody">OPM Flow supports two-component storage with <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a>.</text:p>
     <table:table table:name="Table2087" table:style-name="Table2087">
      <table:table-column table:style-name="Table2087.A"/>
      <table:table-column table:style-name="Table2087.B"/>
@@ -4412,7 +4411,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents">ZCOMP</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2087.C2" table:number-columns-spanned="3" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">A series of real valued columnar vectors, with each columnar vector representing a compositional component's mole fraction as a function of <text:a xlink:href="#__RefHeading___Toc58139_3701168388">DEPTH</text:a>. <text:s/>In addition, the sum of the compositional component mole fractions must sum to one for a given <text:a xlink:href="#__RefHeading___Toc58139_3701168388">DEPTH</text:a> value, otherwise an error will occur. Secondly, if the composition is independent of depth, then only one row is required.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">One column per component gives its mole fraction at each <text:a xlink:href="#__RefHeading___Toc58139_3701168388">DEPTH</text:a>. Mole fractions must be finite, non-negative and sum to one. OPM Flow rejects sums that differ from one by more than 0.001. Otherwise it normalizes the fractions and warns if the difference exceeds floating-point roundoff. A single row is sufficient for a constant composition.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4461,7 +4460,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable417" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.201</text:sequence>: ZMFVD Keyword Description</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines how to confirm a two component formulation, together with defining the names of the composition components, as well as the compositional gradient, to be used with the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> options.</text:p>
+    <text:p text:style-name="_40_TextBody">This example assumes that the number of components is two, as defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>CONFIRM NUMBER OF COMPOSITIONAL COMPONENTS (OPM FLOW KEYWORD)</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
@@ -4482,7 +4481,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example"><text:s text:c="9"/>2100 <text:s text:c="3"/>0.0 <text:s text:c="2"/>1.0 <text:s text:c="11"/></text:p>
     <text:p text:style-name="_40_Example">/ <text:s text:c="6"/></text:p>
     <text:p text:style-name="_40_Example"></text:p>
-    <text:p text:style-name="_40_TextBody">The following example defines the initial total composition versus depth tables for a compositional model with seven components, two equilibration regions and a gas-oil contact at a depth of 2574 feet.</text:p>
+    <text:p text:style-name="_40_TextBody">The following flow_comp example uses seven components, two equilibration regions and a gas-oil contact at 2574 feet.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- <text:s text:c="6"/>COMPOSITIONAL COMPONENT MOLE FRACTIONS VS DEPTH</text:p>
     <text:p text:style-name="_40_Example">--</text:p>

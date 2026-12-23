@@ -4170,10 +4170,10 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Description</text:h>
-    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_PARACHOR_8_3">PARACHOR</text:a> keyword may be used to specify the parachors for each of the compositional components active in the model and for each equation of state. The keyword should only be used if the compositional mode and the miscible option have been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> and <text:a xlink:href="#__RefHeading___Toc61978_4106839650">MISCIBLE</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section. The <text:a xlink:href="#REF_HEADING_KEYWORD_PARACHOR_8_3">PARACHOR</text:a> keyword will be ignored if the <text:a xlink:href="#__RefHeading___Toc61978_4106839650">MISCIBLE</text:a> keyword is not present.</text:p>
+    <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_PARACHOR_8_3">PARACHOR</text:a> keyword may be used to specify the parachors for each of the compositional components active in the model and for each equation of state. The keyword should only be used if the compositional mode and the miscible option have been requested using the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> and <text:a xlink:href="#__RefHeading___Toc61978_4106839650">MISCIBLE</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="_40_TextBody">The parachors are used to evaluate the surface tensions as a function of the oil and gas compositions and molar densities using the Macleod-Sugden correlation<text:note text:id="ftn999" text:note-class="footnote"><text:note-citation>1</text:note-citation><text:note-body><text:p text:style-name="Footnote">D. B. Macleod; On a relation between surface tension and density. Trans. Faraday Soc. 1923; 19 (July): 38–41. https://doi.org/10.1039/TF9231900038</text:p></text:note-body></text:note> <text:note text:id="ftn999" text:note-class="footnote"><text:note-citation>1</text:note-citation><text:note-body><text:p text:style-name="Footnote">Samuel Sugden; VI.—The variation of surface tension with temperature and some related functions. J. Chem. Soc., Trans. 1924; 125 32–41. https://doi.org/10.1039/CT9242500032</text:p></text:note-body></text:note>.</text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">This keyword is not supported by OPM Flow but it will be parsed and its data ignored.</text:p>
+    <text:p text:style-name="_40_TextBody">OPM Flow reports an error if <text:a xlink:href="#__RefHeading___Toc61978_4106839650">MISCIBLE</text:a> is present. Otherwise it issues a warning and ignores the parachors.</text:p>
     <table:table table:name="Table2084" table:style-name="Table2084">
      <table:table-column table:style-name="Table2084.A"/>
      <table:table-column table:style-name="Table2084.B"/>
@@ -4245,7 +4245,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Notes_20_Title">Notes:</text:p>
        <text:list text:style-name="_40_NumberedListTable">
         <text:list-item text:start-value="1">
-         <text:p text:style-name="_40_Table_20_Notes">The keyword is followed by NMEOSS records as specified by the <text:a xlink:href="#__RefHeading___Toc89327_327352552">TABDIMS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">The keyword is followed by NMEOSR records as specified by the <text:a xlink:href="#__RefHeading___Toc89327_327352552">TABDIMS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
         </text:list-item>
         <text:list-item>
          <text:p text:style-name="_40_Table_20_Notes">Each record must contain <text:span text:style-name="NotKeyword">COMPS</text:span> values as specified by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
@@ -4264,14 +4264,14 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="Table">Table <text:sequence text:ref-name="refTable0" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">8.3.340.1</text:sequence>: <text:span text:style-name="NotKeyword">PARACHOR</text:span> Keyword Description</text:p>
     <text:h text:style-name="Heading_20_4" text:outline-level="4">Examples</text:h>
-    <text:p text:style-name="_40_TextBody">The following example defines the parachors for each component in a single three-component surface equation of state model.</text:p>
+    <text:p text:style-name="_40_TextBody">The following example defines the parachors for each component in a single three-component reservoir equation of state model.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- COMPONENT PARACHORS</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">PARACHOR</text:p>
     <text:p text:style-name="_40_Example"><text:s text:c="2"/>77.0     78.0     108.0    /</text:p>
     <text:p text:style-name="_40_Example"/>
-    <text:p text:style-name="_40_TextBody">The following example defines the parachors for each component in two three-component surface equation of state models.</text:p>
+    <text:p text:style-name="_40_TextBody">The following example defines the parachors for each component in two three-component reservoir equation of state models.</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">-- COMPONENT PARACHORS</text:p>
     <text:p text:style-name="_40_Example">--</text:p>

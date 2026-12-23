@@ -4182,7 +4182,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:h text:style-name="Heading_20_4" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc32167_370116838837"/>Description<text:bookmark-end text:name="__RefHeading___Toc32167_370116838837"/></text:h>
     <text:p text:style-name="_40_TextBody">The <text:a xlink:href="#REF_HEADING_KEYWORD_WINJOIL_12_3">WINJOIL</text:a> keyword defines the properties of the injection oil stream for a given well. </text:p>
     <text:p text:style-name="_40_TextBody">OPM Flow does not currently support the general compositional modeling formulation.</text:p>
-    <text:p text:style-name="_40_TextBody">This keyword is not supported by OPM Flow but has no effect on the results so it will be ignored.</text:p>
+    <text:p text:style-name="_40_TextBody">In the 2026.10 release, OPM Flow stores the oil stream specified by this keyword, but the experimental flow_comp simulator does not use it for oil injection.</text:p>
     <table:table table:name="Table2000" table:style-name="Table2000">
      <table:table-column table:style-name="Table2000.A"/>
      <table:table-column table:style-name="Table2000.B"/>
@@ -4249,7 +4249,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents">A defined character string that determines the properties of the injection oil, and as should be set to one of the following values:</text:p>
        <text:list text:style-name="_40_NumberedListTable">
         <text:list-item text:start-value="1">
-         <text:p text:style-name="_40_Table_20_Notes">STREAM: Here the gas injection composition is given by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, with the name of injected fluid given by the STREAM parameter on this record.</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">STREAM: Here the oil injection composition is given by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, with the name of the injected fluid given by the STREAM parameter on this record.</text:p>
         </text:list-item>
        </text:list>
        <text:p text:style-name="_40_Table_20_Contents">Only the first two characters are significant.</text:p>

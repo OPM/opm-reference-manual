@@ -4288,16 +4288,16 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
      </table:table-row>
     </table:table>
     <text:h text:style-name="P18686" text:outline-level="4" text:is-list-header="true"><text:bookmark-start text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2"/>Description<text:bookmark-end text:name="__RefHeading___Toc10367_370116838818 Copy 1 Copy 1 Copy 1 Copy 2"/></text:h>
-    <text:p text:style-name="P12724">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword defines a well stream together with the compositional component mole factions, associated with the well stream, as such it should have the same number of entries as that declared via the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, and the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1">NCOMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a> section. Once a gas well stream has been defined, it can be used with either the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> or <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, to set the injected gas composition. Similarly, <text:s/>if an oil well stream has been defined by <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a>, then the well stream can be used with the <text:a xlink:href="#REF_HEADING_KEYWORD_WINJOIL_12_3">WINJOIL</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, to specify the injected oil composition.</text:p>
-    <text:p text:style-name="P12724">The keyword should only be used if the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section have also be activated for the gas-water two component model.</text:p>
+    <text:p text:style-name="P12724">The <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword defines a named injection stream by its component mole fractions. Define the stream before referring to it in <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a> or <text:a xlink:href="#REF_HEADING_KEYWORD_GINJGAS_12_3">GINJGAS</text:a> for gas injection, or in <text:a xlink:href="#REF_HEADING_KEYWORD_WINJOIL_12_3">WINJOIL</text:a> for oil injection.</text:p>
+    <text:p text:style-name="P12724">For two-component gas-water storage in OPM Flow, specify <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a>.</text:p>
     <table:table table:name="Table2308" table:style-name="Table2308">
      <table:table-column table:style-name="Table2308.A"/>
      <table:table-header-rows>
       <table:table-row table:style-name="Table2308.1">
        <table:table-cell table:style-name="Table2308.A1" office:value-type="string">
         <text:p text:style-name="P10234">Note</text:p>
-        <text:p text:style-name="P10197">This is an OPM Flow keyword used with OPM Flow’s <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> keywords in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section, and should not be confused with the more general version of the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword used in the commercial compositional simulator.</text:p>
-        <text:p text:style-name="P10210">Secondly, although OPM Flow parses the keyword, the simulator currently ignores the data for this keyword.</text:p>
+        <text:p text:style-name="P10197">In this storage model, OPM Flow parses <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> but ignores the stream composition.</text:p>
+        <text:p text:style-name="P10210">The experimental flow_comp simulator uses the gas stream selected by <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2 Copy 1">WINJGAS</text:a>. Specify <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> without <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> or <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a>.</text:p>
        </table:table-cell>
       </table:table-row>
      </table:table-header-rows>
@@ -4366,9 +4366,9 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
       </table:table-cell>
       <table:table-cell table:style-name="Table2309.C2" table:number-columns-spanned="3" office:value-type="string">
        <text:p text:style-name="P1158">A row vector, with each item representing a compositional component mole fraction for a given component. <text:s/></text:p>
-       <text:p text:style-name="P1158">In addition, the sum of the compositional component mole fractions must sum to one, otherwise an error will occur. </text:p>
-       <text:p text:style-name="P1157">Note that the number ZCOMP values, should be the same as that entered via the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1">NCOMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a> section, and the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section. However, <text:s/>for a given ZCOMP component, the mole fraction may be defaulted with 1*, in which case the mole fraction is set to zero. Secondly, ZCOMP may be terminated early, in this case the undefined mole fractions will be set to zero.</text:p>
-       <text:p text:style-name="P1156">Finally, only the default value of two components are currently supported by OPM Flow.</text:p>
+       <text:p text:style-name="P1158">Mole fractions must be finite, non-negative and sum to one. OPM Flow rejects sums that differ from one by more than 0.001. Otherwise it normalizes the fractions and warns if the difference exceeds floating-point roundoff.</text:p>
+       <text:p text:style-name="P1157">Enter the fractions in component order. <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> sets the number of components. If specified, <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1">NCOMPS</text:a> in <text:a xlink:href="#__RefHeading___Toc39329_784232322">PROPS</text:a> must agree. A defaulted fraction (1*) and any omitted trailing fractions are zero.</text:p>
+       <text:p text:style-name="P1156">The gas-water storage model described here has two components.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4411,7 +4411,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     </table:table>
     <text:p text:style-name="P14975">Table <text:sequence text:ref-name="refTable628" text:name="Table" text:formula="ooow:Table+1" style:num-format="1">12.86</text:sequence>: WELLSTRE Keyword Description</text:p>
     <text:h text:style-name="P18686" text:outline-level="4">Example</text:h>
-    <text:p text:style-name="P12720">The following example defines how to specify a two component formulation, together with defining the names of the composition components, to be used with the <text:a xlink:href="#__RefHeading___Toc387968_1616145207">CO2STORE</text:a> and <text:a xlink:href="#__RefHeading___Toc38607_2267116897 Copy 1">GASWAT</text:a> options.</text:p>
+    <text:p text:style-name="P12720">The following example assumes that the number of components is two, as defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1">COMPS</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc55591_1778172979">RUNSPEC</text:a> section.</text:p>
     <text:p text:style-name="P13439">-- ==============================================================================</text:p>
     <text:p text:style-name="P13439">-- </text:p>
     <text:p text:style-name="P13439">-- PROPS SECTION </text:p>
@@ -4429,7 +4429,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="P14543"><text:s text:c="9"/>&apos;CO2&apos;</text:p>
     <text:p text:style-name="P14543"><text:s text:c="9"/>&apos;H2O&apos; <text:s text:c="64"/>/</text:p>
     <text:p text:style-name="P11691"/>
-    <text:p text:style-name="P11691">The second part of the example, defines the well stream for the above two component CO<text:span text:style-name="T4092">2</text:span> water system.</text:p>
+    <text:p text:style-name="P11691">The following record defines the well stream for this two-component system.</text:p>
     <text:p text:style-name="P13439"><text:soft-page-break/>-- ==============================================================================</text:p>
     <text:p text:style-name="P13439">-- </text:p>
     <text:p text:style-name="P13439">-- SCHEDULE SECTION </text:p>
@@ -4442,7 +4442,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="P13212">-- WELL <text:s text:c="4"/>-- WELL STREAM COMPOSITIONAL COMPONENT <text:s text:c="6"/>-- </text:p>
     <text:p text:style-name="P13212">-- STREAM <text:s text:c="2"/>-- <text:s text:c="9"/>MOLE FRACTIONS <text:s text:c="18"/>-- <text:s text:c="8"/></text:p>
     <text:p text:style-name="P13212">WELLSTRE <text:s text:c="152"/></text:p>
-    <text:p text:style-name="P13212">&apos;C02STREAM&apos; <text:s text:c="3"/>1.000 <text:s text:c="2"/>0.000 <text:s text:c="30"/>/</text:p>
+    <text:p text:style-name="P13212">&apos;CO2STRM&apos; <text:s text:c="5"/>1.000 <text:s text:c="2"/>0.000 <text:s text:c="30"/>/</text:p>
     <text:p text:style-name="P13212">/ <text:s text:c="2"/></text:p>
     <text:p text:style-name="_40_TextBody"/>
     <text:p text:style-name="P12725">Here the well stream consists of 100% CO<text:span text:style-name="T4092">2</text:span> and zero water.</text:p>

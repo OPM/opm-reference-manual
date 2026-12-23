@@ -4225,7 +4225,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents">GROUP</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">A character string of up to eight characters in length that defines the group name for which the advance import gas is being defined.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">The name of the group for which the injection gas is defined (up to eight characters).</text:p>
        <text:p text:style-name="_40_Table_20_Contents">Note that the group hierarchy should be defined by the <text:a xlink:href="#__RefHeading___Toc118321_1596574740">GRUPTREE</text:a> keyword in the <text:a xlink:href="#__RefHeading___Toc43945_784232322">SCHEDULE</text:a> section, when there is more than one level of groups, otherwise all the groups will sit directly under the <text:a xlink:href="#__RefHeading___Toc71850_2267116897">FIELD</text:a> group in the group tree hierarchy.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
@@ -4251,7 +4251,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
          <text:p text:style-name="_40_Table_20_Notes">STREA: The injected gas composition is defined by the <text:a xlink:href="#__RefHeading___Toc27871_3671211675 Copy 1 Copy 1 Copy 1 Copy 2">WELLSTRE</text:a> keyword. The name of the stream must be specified in item 3 (STREAM).</text:p>
         </text:list-item>
         <text:list-item>
-         <text:p text:style-name="_40_Table_20_Notes">MIX: The injected gas composition is defined as a mixture using either the WINJMIX or WINJORD keyword. The name of the mixture must be specified in item 3 (STREAM).</text:p>
+         <text:p text:style-name="_40_Table_20_Notes">MIX: In the commercial simulator, specify the name of a WINJMIX or WINJORD mixture in item 3 (STREAM).</text:p>
         </text:list-item>
         <text:list-item>
          <text:p text:style-name="_40_Table_20_Notes">GV: The injection fluid is taken from the vapor production of a specified group. The group name must be specified in item 3 (STREAM).</text:p>
@@ -4264,7 +4264,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
         </text:list-item>
        </text:list>
        <text:p text:style-name="_40_Table_20_Contents">Only the first two characters of FLUID are significant.</text:p>
-       <text:p text:style-name="_40_Table_20_Contents">Only the STREA and GRUP options are supported by OPM Flow.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">OPM Flow accepts STREA and GRUP. The 2026.10 simulator does not use the group stream.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4280,9 +4280,9 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
        <text:p text:style-name="_40_Table_20_Contents">STREAM</text:p>
       </table:table-cell>
       <table:table-cell table:style-name="Table2000.A2" table:number-columns-spanned="3" office:value-type="string">
-       <text:p text:style-name="_40_Table_20_Contents">A character string that defines the stream, mixture, group, or well name that supplies the injection stream if FLUID is set equal to STREAM, MIX, GV, or WV respectively.</text:p>
-       <text:p text:style-name="_40_Table_20_Contents">The gas available from a source group or well can be supplemented by an advance gas supply defined respectively by the GADVANCE or WADVANCE keywords.</text:p>
-       <text:p text:style-name="_40_Table_20_Contents">By default the fuel gas defined by the GRUPFUEL keyword and the sales gas defined by the GRUPSALE keyword are taken from the source group before reinjection. However, the priorities for reinjection, fuel and sales gas can be modified using the WTAKEGAS keyword.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">A character string that defines the stream, mixture, group, or well name that supplies the injection stream if FLUID is set to STREA, MIX, GV or WV, respectively.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">In the commercial simulator, GADVANCE or WADVANCE can supplement the gas from a group or well, respectively.</text:p>
+       <text:p text:style-name="_40_Table_20_Contents">The commercial simulator normally deducts fuel (GRUPFUEL) and sales gas (GRUPSALE) before reinjection. WTAKEGAS changes these priorities.</text:p>
       </table:table-cell>
       <table:covered-table-cell/>
       <table:covered-table-cell/>
@@ -4348,7 +4348,7 @@ Updated with AFR/TSA Rev-D comments and new keywords.</dc:description><meta:init
     <text:p text:style-name="_40_Example">-- DEFINE GROUP INJECTION GAS</text:p>
     <text:p text:style-name="_40_Example">--</text:p>
     <text:p text:style-name="_40_Example">GINJGAS</text:p>
-    <text:p text:style-name="_40_Example"><text:s text:c="2"/>&apos;GI*&apos; &apos;STREAM&apos; &apos;GAS1&apos; /</text:p>
+    <text:p text:style-name="_40_Example"><text:s text:c="2"/>&apos;GI*&apos; &apos;STREA&apos; &apos;GAS1&apos; /</text:p>
     <text:p text:style-name="_40_Example">/</text:p>
    </text:section>
   </office:text>
